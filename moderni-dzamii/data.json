@@ -1,7 +1,7 @@
 {
   "license": "ODbL 1.0 for OpenStreetMap-derived location data; factual historical annotations cite the sources",
   "date": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors; Geofabrik Macedonia extract",
+  "attribution": "© OpenStreetMap contributors; Geofabrik Macedonia extract; именувани јавни извори по запис",
   "records": [
     {
       "id": "m1",
@@ -16,7 +16,9 @@
       "lat": 42.018517,
       "lon": 21.431472,
       "osm": "https://www.openstreetmap.org/way/1595859772",
-      "alt": "Xhamia Mëshira"
+      "alt": "Xhamia Mëshira",
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m2",
@@ -31,7 +33,9 @@
       "lat": 41.802143,
       "lon": 21.428972,
       "osm": "https://www.openstreetmap.org/node/12782583801",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m3",
@@ -46,7 +50,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m4",
@@ -61,7 +67,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m5",
@@ -77,7 +85,9 @@
       "lon": 21.445606,
       "osm": null,
       "alt": null,
-      "photoGallery": "https://ceipa.pmf.ukim.mk/mk/node/51"
+      "photoGallery": "https://ceipa.pmf.ukim.mk/mk/node/51",
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m6",
@@ -100,7 +110,9 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "caption": "Фотографија на објектот"
-      }
+      },
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m7",
@@ -116,7 +128,9 @@
       "lon": 21.437507,
       "osm": "https://www.openstreetmap.org/way/1559869046",
       "alt": null,
-      "photoGallery": "https://ceipa.pmf.ukim.mk/mk/node/31"
+      "photoGallery": "https://ceipa.pmf.ukim.mk/mk/node/31",
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m8",
@@ -139,7 +153,9 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
         "caption": "Фотографија на објектот"
-      }
+      },
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m9",
@@ -162,7 +178,9 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "caption": "Фотографија на објектот"
-      }
+      },
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m10",
@@ -177,7 +195,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m11",
@@ -192,7 +212,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m12",
@@ -207,7 +229,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m13",
@@ -222,7 +246,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m14",
@@ -237,7 +263,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m15",
@@ -252,7 +280,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m16",
@@ -267,7 +297,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m17",
@@ -282,7 +314,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m18",
@@ -297,7 +331,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m19",
@@ -312,7 +348,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m20",
@@ -327,7 +365,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m21",
@@ -342,7 +382,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m22",
@@ -357,7 +399,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m23",
@@ -372,7 +416,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m24",
@@ -387,7 +433,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m25",
@@ -402,7 +450,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m26",
@@ -417,7 +467,9 @@
       "lat": 41.918864,
       "lon": 21.479522,
       "osm": "https://www.openstreetmap.org/node/588949051",
-      "alt": "Sultan Mehmed Dzamija - Batinci"
+      "alt": "Sultan Mehmed Dzamija - Batinci",
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m27",
@@ -432,7 +484,9 @@
       "lat": 41.93846,
       "lon": 21.51354,
       "osm": "https://www.openstreetmap.org/node/12945216889",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m28",
@@ -447,7 +501,9 @@
       "lat": 41.92775,
       "lon": 21.538064,
       "osm": "https://www.openstreetmap.org/node/13280008141",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m29",
@@ -462,7 +518,9 @@
       "lat": 42.018894,
       "lon": 21.445295,
       "osm": "https://www.openstreetmap.org/way/466723143",
-      "alt": "Xhamia e Cairit"
+      "alt": "Xhamia e Cairit",
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m30",
@@ -477,7 +535,9 @@
       "lat": 42.018615,
       "lon": 21.438384,
       "osm": "https://www.openstreetmap.org/way/467457983",
-      "alt": "Xhamia e Uhudit"
+      "alt": "Xhamia e Uhudit",
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m31",
@@ -492,7 +552,9 @@
       "lat": 42.028737,
       "lon": 21.442442,
       "osm": "https://www.openstreetmap.org/way/477551689",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m32",
@@ -507,7 +569,9 @@
       "lat": 42.02376,
       "lon": 21.450997,
       "osm": "https://www.openstreetmap.org/way/477563584",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m33",
@@ -522,7 +586,9 @@
       "lat": 42.008438,
       "lon": 21.438758,
       "osm": "https://www.openstreetmap.org/way/479137723",
-      "alt": "Xhamia e Haxhi Femih"
+      "alt": "Xhamia e Haxhi Femih",
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m34",
@@ -537,7 +603,9 @@
       "lat": 41.97333,
       "lon": 21.238612,
       "osm": "https://www.openstreetmap.org/way/707017723",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m35",
@@ -552,7 +620,9 @@
       "lat": 41.997546,
       "lon": 21.366316,
       "osm": "https://www.openstreetmap.org/way/834714770",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m36",
@@ -567,7 +637,9 @@
       "lat": 42.003126,
       "lon": 21.383456,
       "osm": "https://www.openstreetmap.org/way/834714772",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m37",
@@ -582,7 +654,9 @@
       "lat": 42.002349,
       "lon": 21.445306,
       "osm": "https://www.openstreetmap.org/way/834714773",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m38",
@@ -597,7 +671,9 @@
       "lat": 42.039022,
       "lon": 21.415716,
       "osm": "https://www.openstreetmap.org/way/1111877149",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m39",
@@ -612,7 +688,9 @@
       "lat": 42.014947,
       "lon": 21.514185,
       "osm": "https://www.openstreetmap.org/way/1112340725",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m40",
@@ -627,7 +705,9 @@
       "lat": 41.920139,
       "lon": 21.535311,
       "osm": "https://www.openstreetmap.org/way/1312049853",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m41",
@@ -642,7 +722,9 @@
       "lat": 42.066068,
       "lon": 21.335703,
       "osm": "https://www.openstreetmap.org/way/1340581706",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m42",
@@ -657,7 +739,9 @@
       "lat": 42.011525,
       "lon": 21.433526,
       "osm": "https://www.openstreetmap.org/way/1342720042",
-      "alt": "Xhamia e Malik Begut"
+      "alt": "Xhamia e Malik Begut",
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m43",
@@ -672,7 +756,9 @@
       "lat": 41.923078,
       "lon": 21.48881,
       "osm": "https://www.openstreetmap.org/way/1394408529",
-      "alt": "Sandzak Dzamija - Ljubosh"
+      "alt": "Sandzak Dzamija - Ljubosh",
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m44",
@@ -687,7 +773,9 @@
       "lat": 41.979039,
       "lon": 21.3034,
       "osm": "https://www.openstreetmap.org/way/1458242153",
-      "alt": "Dzamija Glumovo"
+      "alt": "Dzamija Glumovo",
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m45",
@@ -702,7 +790,9 @@
       "lat": 41.940165,
       "lon": 21.334188,
       "osm": "https://www.openstreetmap.org/way/1500343862",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m46",
@@ -717,7 +807,9 @@
       "lat": 41.926559,
       "lon": 21.681795,
       "osm": "https://www.openstreetmap.org/way/1572412471",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m47",
@@ -732,7 +824,9 @@
       "lat": 42.009617,
       "lon": 21.318825,
       "osm": "https://www.openstreetmap.org/node/2389661329",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m48",
@@ -747,7 +841,9 @@
       "lat": 41.915362,
       "lon": 21.468615,
       "osm": "https://www.openstreetmap.org/node/12782582489",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m49",
@@ -762,7 +858,9 @@
       "lat": 41.918979,
       "lon": 21.464082,
       "osm": "https://www.openstreetmap.org/node/12782582490",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m50",
@@ -777,7 +875,9 @@
       "lat": 41.86029,
       "lon": 21.606879,
       "osm": "https://www.openstreetmap.org/node/12782582496",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m51",
@@ -792,7 +892,9 @@
       "lat": 41.844246,
       "lon": 21.624288,
       "osm": "https://www.openstreetmap.org/node/12782582497",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m52",
@@ -807,7 +909,9 @@
       "lat": 41.82574,
       "lon": 21.495612,
       "osm": "https://www.openstreetmap.org/node/12782582500",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m53",
@@ -822,7 +926,9 @@
       "lat": 41.97814,
       "lon": 21.374194,
       "osm": "https://www.openstreetmap.org/way/123273629",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m54",
@@ -837,7 +943,9 @@
       "lat": 41.978562,
       "lon": 21.307731,
       "osm": "https://www.openstreetmap.org/way/230351055",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m55",
@@ -852,7 +960,9 @@
       "lat": 41.983794,
       "lon": 21.270699,
       "osm": "https://www.openstreetmap.org/way/244810950",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m56",
@@ -867,7 +977,9 @@
       "lat": 41.986813,
       "lon": 21.287533,
       "osm": "https://www.openstreetmap.org/way/244812163",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m57",
@@ -882,7 +994,9 @@
       "lat": 41.896053,
       "lon": 21.681628,
       "osm": "https://www.openstreetmap.org/way/334764651",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m58",
@@ -897,7 +1011,9 @@
       "lat": 42.02155,
       "lon": 21.562355,
       "osm": "https://www.openstreetmap.org/way/407544550",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m59",
@@ -912,7 +1028,9 @@
       "lat": 41.924495,
       "lon": 21.58488,
       "osm": "https://www.openstreetmap.org/way/422507755",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m60",
@@ -927,7 +1045,9 @@
       "lat": 42.141139,
       "lon": 21.305309,
       "osm": "https://www.openstreetmap.org/way/437680116",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m61",
@@ -942,7 +1062,9 @@
       "lat": 41.98775,
       "lon": 21.420873,
       "osm": "https://www.openstreetmap.org/way/446074133",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m62",
@@ -957,7 +1079,9 @@
       "lat": 42.005393,
       "lon": 21.444605,
       "osm": "https://www.openstreetmap.org/way/477935706",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m63",
@@ -972,7 +1096,9 @@
       "lat": 41.800179,
       "lon": 21.316414,
       "osm": "https://www.openstreetmap.org/way/601050389",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m64",
@@ -987,7 +1113,9 @@
       "lat": 41.991431,
       "lon": 21.328482,
       "osm": "https://www.openstreetmap.org/way/670610270",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m65",
@@ -1002,7 +1130,9 @@
       "lat": 42.032653,
       "lon": 21.417993,
       "osm": "https://www.openstreetmap.org/way/670738090",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m66",
@@ -1017,7 +1147,9 @@
       "lat": 42.000795,
       "lon": 21.320137,
       "osm": "https://www.openstreetmap.org/way/671300794",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m67",
@@ -1032,7 +1164,9 @@
       "lat": 42.151556,
       "lon": 21.333603,
       "osm": "https://www.openstreetmap.org/way/723912728",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m68",
@@ -1047,7 +1181,9 @@
       "lat": 41.999663,
       "lon": 21.193137,
       "osm": "https://www.openstreetmap.org/way/834714775",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m69",
@@ -1062,7 +1198,9 @@
       "lat": 42.002519,
       "lon": 21.307687,
       "osm": "https://www.openstreetmap.org/way/834714778",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m70",
@@ -1077,7 +1215,9 @@
       "lat": 42.028709,
       "lon": 21.558618,
       "osm": "https://www.openstreetmap.org/way/881591345",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m71",
@@ -1092,7 +1232,9 @@
       "lat": 42.028329,
       "lon": 21.425954,
       "osm": "https://www.openstreetmap.org/way/1111876441",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m72",
@@ -1107,7 +1249,9 @@
       "lat": 42.028316,
       "lon": 21.42149,
       "osm": "https://www.openstreetmap.org/way/1111876442",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m73",
@@ -1122,7 +1266,9 @@
       "lat": 42.039278,
       "lon": 21.402269,
       "osm": "https://www.openstreetmap.org/way/1111876443",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m74",
@@ -1137,7 +1283,9 @@
       "lat": 42.009194,
       "lon": 21.438301,
       "osm": "https://www.openstreetmap.org/way/1112334084",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m75",
@@ -1152,7 +1300,9 @@
       "lat": 42.018705,
       "lon": 21.513451,
       "osm": "https://www.openstreetmap.org/way/1112340726",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m76",
@@ -1167,7 +1317,9 @@
       "lat": 42.019274,
       "lon": 21.50323,
       "osm": "https://www.openstreetmap.org/way/1112340727",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m77",
@@ -1182,7 +1334,9 @@
       "lat": 42.037136,
       "lon": 21.425389,
       "osm": "https://www.openstreetmap.org/way/1137649642",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m78",
@@ -1197,7 +1351,9 @@
       "lat": 42.036961,
       "lon": 21.432077,
       "osm": "https://www.openstreetmap.org/way/1137649643",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m79",
@@ -1212,7 +1368,9 @@
       "lat": 42.032751,
       "lon": 21.428122,
       "osm": "https://www.openstreetmap.org/way/1137649644",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m80",
@@ -1227,7 +1385,9 @@
       "lat": 42.24277,
       "lon": 21.392191,
       "osm": "https://www.openstreetmap.org/way/1260602979",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m81",
@@ -1242,7 +1402,9 @@
       "lat": 41.91395,
       "lon": 21.530126,
       "osm": "https://www.openstreetmap.org/way/1312049855",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m82",
@@ -1257,7 +1419,9 @@
       "lat": 41.925686,
       "lon": 21.530503,
       "osm": "https://www.openstreetmap.org/way/1312049859",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m83",
@@ -1272,7 +1436,9 @@
       "lat": 42.083268,
       "lon": 21.212876,
       "osm": "https://www.openstreetmap.org/way/1340980956",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m84",
@@ -1287,7 +1453,9 @@
       "lat": 42.044195,
       "lon": 21.466383,
       "osm": "https://www.openstreetmap.org/way/1341070158",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m85",
@@ -1302,7 +1470,9 @@
       "lat": 42.028005,
       "lon": 21.285973,
       "osm": "https://www.openstreetmap.org/way/1341070402",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m86",
@@ -1317,7 +1487,9 @@
       "lat": 42.224881,
       "lon": 21.472468,
       "osm": "https://www.openstreetmap.org/way/1341586046",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m87",
@@ -1332,7 +1504,9 @@
       "lat": 41.909311,
       "lon": 21.550065,
       "osm": "https://www.openstreetmap.org/way/1378440260",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m88",
@@ -1347,7 +1521,9 @@
       "lat": 41.916426,
       "lon": 21.554305,
       "osm": "https://www.openstreetmap.org/way/1378440261",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m89",
@@ -1362,7 +1538,9 @@
       "lat": 42.201093,
       "lon": 21.50673,
       "osm": "https://www.openstreetmap.org/way/1415693001",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m90",
@@ -1377,7 +1555,9 @@
       "lat": 42.095074,
       "lon": 21.472132,
       "osm": "https://www.openstreetmap.org/way/1431717017",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m91",
@@ -1392,7 +1572,9 @@
       "lat": 42.095891,
       "lon": 21.469409,
       "osm": "https://www.openstreetmap.org/way/1431717018",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m92",
@@ -1407,7 +1589,9 @@
       "lat": 42.097135,
       "lon": 21.471288,
       "osm": "https://www.openstreetmap.org/way/1431717019",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m93",
@@ -1422,7 +1606,9 @@
       "lat": 41.834274,
       "lon": 21.601764,
       "osm": "https://www.openstreetmap.org/way/1435302079",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m94",
@@ -1437,7 +1623,9 @@
       "lat": 41.945897,
       "lon": 21.352822,
       "osm": "https://www.openstreetmap.org/way/1500618054",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m95",
@@ -1452,7 +1640,9 @@
       "lat": 41.791533,
       "lon": 21.56709,
       "osm": "https://www.openstreetmap.org/way/1502283945",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m96",
@@ -1467,7 +1657,9 @@
       "lat": 41.969001,
       "lon": 21.285573,
       "osm": "https://www.openstreetmap.org/way/1571225297",
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m97",
@@ -1481,7 +1673,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m98",
@@ -1495,7 +1689,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m99",
@@ -1509,7 +1705,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m100",
@@ -1524,7 +1722,9 @@
       "lon": null,
       "osm": null,
       "alt": null,
-      "src2": "https://bfi.mk/muftinia-e-shkupit/"
+      "src2": "https://bfi.mk/muftinia-e-shkupit/",
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m101",
@@ -1538,7 +1738,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m102",
@@ -1552,7 +1754,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m103",
@@ -1566,7 +1770,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m104",
@@ -1580,7 +1786,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m105",
@@ -1594,7 +1802,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m106",
@@ -1608,7 +1818,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m107",
@@ -1622,7 +1834,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m108",
@@ -1636,7 +1850,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m109",
@@ -1650,7 +1866,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m110",
@@ -1665,7 +1883,9 @@
       "lon": null,
       "osm": null,
       "alt": null,
-      "src2": "https://bfi.mk/muftinia-e-shkupit/"
+      "src2": "https://bfi.mk/muftinia-e-shkupit/",
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m111",
@@ -1679,7 +1899,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m112",
@@ -1693,7 +1915,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": null
+      "alt": null,
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m113",
@@ -1708,7 +1932,9 @@
       "lat": null,
       "lon": null,
       "osm": null,
-      "alt": "Kasim Beu"
+      "alt": "Kasim Beu",
+      "region": "Скопски",
+      "district": "Скопски"
     },
     {
       "id": "m114",
@@ -1724,7 +1950,179 @@
       "lon": 21.442448,
       "osm": "https://www.openstreetmap.org/way/477935666",
       "alt": "Hatundžuk",
-      "photoGallery": "https://ceipa.pmf.ukim.mk/mk/node/32"
+      "photoGallery": "https://ceipa.pmf.ukim.mk/mk/node/32",
+      "region": "Скопски",
+      "district": "Скопски"
+    },
+    {
+      "id": "m115",
+      "region": "Полошки",
+      "lat": null,
+      "lon": null,
+      "osm": null,
+      "name": "Нова џамија – Дреновец",
+      "mun": "Тетово",
+      "place": "Дреновец, Тетово",
+      "date": "2022 (отворање)",
+      "status": "нова",
+      "notes": "На 15 октомври 2022 е отворена втората џамија во тетовската населба, според извештајот на ИВЗ во списанието Hëna e Re. Точната геолокација се проверува.",
+      "src": "https://literaturaislame.com/wp-content/uploads/2025/12/373-Hena-e-Re.pdf#page=6",
+      "src2": "https://bfi.mk/muftinia-e-tetoves/",
+      "alt": "Xhamia e re, Drenovec",
+      "district": "Тетовски"
+    },
+    {
+      "id": "m116",
+      "region": "Полошки",
+      "lat": null,
+      "lon": null,
+      "osm": null,
+      "name": "Бела џамија – Копанце",
+      "mun": "Јегуновце",
+      "place": "Копанце",
+      "date": "2020 (отворање)",
+      "status": "нова",
+      "notes": "Во почетокот на јануари 2020 новата Бела џамија е пуштена во употреба. Извештајот на МИА е заснован на соопштение на Тетовското муфтиство. Точната геолокација се проверува.",
+      "src": "https://religija.mk/pushtena-vo-upotreba-belata-dzamija-vo-tetovskoto-selo-kopance/",
+      "src2": "https://bfi.mk/muftinia-e-tetoves/",
+      "alt": "Xhamia e Bardhë",
+      "district": "Тетовски"
+    },
+    {
+      "id": "m117",
+      "region": "Полошки",
+      "lat": 42.00573,
+      "lon": 20.96676,
+      "osm": "https://www.openstreetmap.org/way/241085465",
+      "name": "Шарена џамија – Тетово",
+      "mun": "Тетово",
+      "place": "Тетово",
+      "date": "2012 (реставрација на фасада)",
+      "status": "обнова",
+      "notes": "Историски објект со потекло од XV век. Во декември 2012 се завршени конзерваторско-реставраторските работи на фасадното сликарство. Тоа не е година на изградба на џамијата.",
+      "src": "https://mkd.mk/makedonija/obnovena-e-fasadata-na-sharenata-dhamija-vo-tetovo/",
+      "src2": "https://heritage.gov.mk/al/2014/10/31/%D0%BA%D0%BE%D0%BD%D0%B7%D0%B5%D1%80%D0%B2%D0%B0%D1%86%D0%B8%D1%98%D0%B0-%D0%BD%D0%B0-%D1%88%D0%B0%D1%80%D0%B5%D0%BD%D0%B0-%D1%9F%D0%B0%D0%BC%D0%B8%D1%98%D0%B0-%D1%81%D0%BE-%D0%BF%D0%B0%D1%80%D0%B8/",
+      "alt": "Xhamia e Larme",
+      "photoGallery": "https://commons.wikimedia.org/wiki/Category:%C5%A0arena_Mosque",
+      "district": "Тетовски"
+    },
+    {
+      "id": "m118",
+      "region": "Полошки",
+      "lat": null,
+      "lon": null,
+      "osm": null,
+      "name": "Медреса Иса-бег – паралелка Тетово",
+      "mun": "Тетово",
+      "place": "Тетово",
+      "date": "2009 (отворање на нов објект)",
+      "status": "образование",
+      "notes": "Редовната настава за девојки започнала во учебната 2004/05 година; новиот училиштен објект е свечено отворен на 31 октомври 2009, според официјалната историја на ИВЗ. Точната геолокација се проверува.",
+      "src": "https://bfi.mk/medreseja-isa-beu/",
+      "alt": "Medreseja Isa Beu, Tetovë",
+      "district": "Тетовски"
+    },
+    {
+      "id": "m119",
+      "region": "Полошки",
+      "lat": null,
+      "lon": null,
+      "osm": null,
+      "name": "Рабиа џамија – Дебреше",
+      "mun": "Гостивар",
+      "place": "Дебреше",
+      "date": "2017 (отворање)",
+      "status": "нова",
+      "notes": "Џамијата Рабиа е свечено пуштена во употреба на 11 јуни 2017; на отворањето е предадено и општинското решение за легализација. Точната геолокација се проверува.",
+      "src": "https://tetova1.com/2017/06/12/u-perurua-xhamia-e-re-ne-debresh-te-gostivarit/",
+      "src2": "https://bfi.mk/muftinia-e-gostivarit/",
+      "alt": "Xhamia Rabia",
+      "district": "Гостиварски"
+    },
+    {
+      "id": "m120",
+      "region": "Полошки",
+      "lat": null,
+      "lon": null,
+      "osm": null,
+      "name": "Нова џамија – Тафовиот бунар, Дебреше",
+      "mun": "Гостивар",
+      "place": "Дебреше",
+      "date": "2013–2018",
+      "status": "нова",
+      "notes": "Изградбата започнала во 2013, а на 3 август 2018 објектот кај Тафовиот бунар е пуштен во употреба. Ова е посебен запис од Рабиа (2017), според местоположбата и различните датуми на отворање. Точната геолокација се проверува.",
+      "src": "https://religija.mk/vo-debreshte-pushtena-nova-dzamija/",
+      "src2": "https://bfi.mk/muftinia-e-gostivarit/",
+      "alt": "Xhamia në Debresh",
+      "district": "Гостиварски"
+    },
+    {
+      "id": "m121",
+      "region": "Полошки",
+      "lat": null,
+      "lon": null,
+      "osm": null,
+      "name": "Хамза џамија – Добри Дол",
+      "mun": "Врапчиште",
+      "place": "Добри Дол",
+      "date": "2021 (повторно отворање)",
+      "status": "обнова",
+      "notes": "На 24 декември 2021 џамијата Хамза е повторно отворена по реновирање; соопштението на Гостиварското муфтиство е објавено во Hëna e Re. Првобитната година на градба и точната геолокација се проверуваат.",
+      "src": "https://literaturaislame.com/wp-content/uploads/2025/12/364-Hena-e-Re.pdf#page=12",
+      "src2": "https://bfi.mk/muftinia-e-gostivarit/",
+      "alt": "Xhamia Hamza, Dobërdoll",
+      "district": "Гостиварски"
+    },
+    {
+      "id": "m122",
+      "region": "Полошки",
+      "lat": null,
+      "lon": null,
+      "osm": null,
+      "name": "Џамија – Врањовце",
+      "mun": "Врапчиште",
+      "place": "Врањовце (Врањофце)",
+      "date": "2021 (обнова)",
+      "status": "обнова",
+      "notes": "На 31 декември 2021 е повторно отворена по целосно реновирање, според соопштението на Гостиварското муфтиство објавено во Hëna e Re. Првобитната година на градба и точната геолокација се проверуваат.",
+      "src": "https://literaturaislame.com/wp-content/uploads/2025/12/364-Hena-e-Re.pdf#page=12",
+      "src2": "https://bfi.mk/muftinia-e-gostivarit/",
+      "alt": "Xhamia e Vranjovcës",
+      "district": "Гостиварски"
+    },
+    {
+      "id": "m123",
+      "region": "Полошки",
+      "lat": 41.79528,
+      "lon": 20.91095,
+      "osm": "https://www.openstreetmap.org/way/265053393",
+      "name": "Саат-џамија (Абу Бекир) – Гостивар",
+      "mun": "Гостивар",
+      "place": "Гостивар",
+      "date": "1994 (градба над стари темели)",
+      "status": "обнова",
+      "notes": "Државната Стратегија за развој на верскиот туризам 2022–2026 наведува првобитен објект од 1676, реновирања во 1920 и 1944 и изградба на денешниот храм во 1994 над старите темели.",
+      "src": "https://kovz.gov.mk/content/Stav/Strategija/StrategijaFin.pdf#page=50",
+      "src2": "https://bfi.mk/muftinia-e-gostivarit/",
+      "alt": "Xhamia e Sahatit / Saat Camii",
+      "photoGallery": "https://commons.wikimedia.org/wiki/Category:Saat_Mosque_(Gostivar)",
+      "district": "Гостиварски"
+    },
+    {
+      "id": "m124",
+      "region": "Полошки",
+      "lat": null,
+      "lon": null,
+      "osm": null,
+      "name": "Медреса Иса-бег – паралелка Гостивар",
+      "mun": "Гостивар",
+      "place": "Гостивар",
+      "date": "2008–2009 (почеток на настава)",
+      "status": "образование",
+      "notes": "ИВЗ ја наведува учебната 2008/09 како почеток на гостиварската паралелка за девојки. Датумот е за образовната дејност, не за изградба на посебен објект. Точната геолокација се проверува.",
+      "src": "https://bfi.mk/medreseja-isa-beu/",
+      "alt": "Medreseja Isa Beu, Gostivar",
+      "district": "Гостиварски"
     }
   ]
 }
