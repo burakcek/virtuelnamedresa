@@ -1709,6 +1709,22 @@
       "lon": null,
       "osm": null,
       "alt": "Kasim Beu"
+    },
+    {
+      "id": "m114",
+      "name": "Хатунџук (Бошњачка џамија)",
+      "mun": "Чаир",
+      "place": "Скопје",
+      "date": "2007–2008 (обнова)",
+      "status": "обнова",
+      "notes": "Историска џамија со вакуфнаме од 1511, тешко оштетена во земјотресот од 1963. Обновена во 2007–2008 и отворена во 2008. Хутбите, верските предавања и активности на џематот се на босански јазик, според јавно достапните извори.",
+      "src": "https://www.aa.com.tr/ba/arhiva/makedonija-ramazan-u-bo%C5%A1nja%C4%8Dkom-d%C5%BEematu-u-skoplju/354652",
+      "src2": "https://sanapress.info/skoplje-hatundzuk-dzamija-s-hutbom-na-bosanskom-jeziku/",
+      "lat": 42.006308,
+      "lon": 21.442448,
+      "osm": "https://www.openstreetmap.org/way/477935666",
+      "alt": "Hatundžuk",
+      "photoGallery": "https://ceipa.pmf.ukim.mk/mk/node/32"
     }
   ]
 }
