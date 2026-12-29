@@ -14,8 +14,8 @@
         "context": "Сулејман ја разбира пораката и се обраќа со благодарност кон Аллах."
       }
     ],
-    "features": "Има три главни телесни делови, шест нозе, антени и надворешен скелет. Многу видови се ориентираат преку хемиски траги.",
-    "organization": "Колонија со репродуктивни единки и работнички; задачите се распределуваат динамично. Јајце → ларва → кукла → возрасна мравка.",
+    "features": "Мравките имаат шест нозе, антени и надворешен скелет. Научно е потврдено дека комуницираат со хемиски сигнали, а некои видови и со вибрации и акустични сигнали.",
+    "organization": "Колонијата се состои од репродуктивни единки и женски работнички; тие распределуваат задачи, обележуваат патеки и предупредуваат на опасност. Јајце → ларва → кукла → возрасна мравка.",
     "importance": "Улога во разградување органска материја, движење почва, ширење семиња и регулирање бројност на други безрбетници. Експерименти со Pheidole megacephala покажале колективен избор меѓу извори на храна при менување услови.",
     "sources": [
       {
@@ -25,9 +25,25 @@
       {
         "title": "Експеримент: Proceedings of the Royal Society B (2009)",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2817102/"
+      },
+      {
+        "title": "Casacci и др. (2013), Current Biology — акустични сигнали кај куклите на мравките",
+        "url": "https://doi.org/10.1016/j.cub.2013.01.010"
+      },
+      {
+        "title": "Investigating alarm pheromones in Ooceraea biroi (2023), Journal of Chemical Ecology",
+        "url": "https://doi.org/10.1007/s10886-023-01407-4"
+      },
+      {
+        "title": "Cell (2023) — нервна реакција на алармни феромони",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10334690/"
+      },
+      {
+        "title": "Scientific Reports (2021) — вибрации според контекстот на однесувањето",
+        "url": "https://www.nature.com/articles/s41598-021-84925-z"
       }
     ],
-    "notice": "Куранскиот настан е верски расказ; научните докази за хемиска комуникација не се доказ за човечки говор кај мравките.",
+    "notice": "Денес е научно потврдено дека мравките меѓусебно комуницираат. Хемиски сигнали (феромони), допири и кај одредени видови вибрации или акустични сигнали им пренесуваат информации за опасност и храна. Истражувањата на Myrmica од 2013 година открија сигнали дури и кај зрелите кукли; експериментите од 2023 година покажаа дека алармните феромони можат да предизвикаат напуштање на гнездото. Ајетот 27:18 го привлекува вниманието токму кон предупредувањето во колонијата. Исламските истражувачи го разгледуваат и фактот дека работничките се женки.",
     "extra": [],
     "photo": {
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Portrait_of_an_ant%2C_profile_view.jpg/960px-Portrait_of_an_ant%2C_profile_view.jpg",
@@ -36,7 +52,19 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "author": "Retro Lenses",
       "taxon": "Formicidae"
-    }
+    },
+    "related": [
+      {
+        "title": "Како може мравки меѓусебно да говорат според Куранот?",
+        "url": "https://infoislamik.wordpress.com/2023/06/14/%d0%be%d0%b4%d0%b3%d0%be%d0%b2%d0%be%d1%80-%d0%bd%d0%b0%d0%ba%d0%be%d0%bd%d1%82%d1%80%d0%b0%d0%b4%d0%b8%d0%ba%d1%86%d0%b8%d0%b8-%d0%b2%d0%be-%d0%ba%d1%83%d1%80%d0%b0%d0%bd%d0%be%d1%82/#_Toc22098",
+        "description": "Посебното прашање за комуникацијата кај мравките, вклучувајќи го истражувањето од 2013 година."
+      },
+      {
+        "title": "Мравката и нејзиниот пол се потенцирани во Куранот",
+        "url": "https://infoislamik.wordpress.com/2020/05/26/%d0%bc%d1%80%d0%b0%d0%b2%d0%ba%d0%b0%d1%82%d0%b0-%d0%b8-%d0%bd%d0%b5%d1%98%d0%b7%d0%b8%d0%bd%d0%b8%d0%be%d1%82-%d0%bf%d0%be%d0%bb-%d1%81%d0%b5-%d0%bf%d0%be%d1%82%d0%b5%d0%bd%d1%86%d0%b8%d1%80%d0%b0/",
+        "description": "Куранскиот ајет и улогата на женските мравки-работнички."
+      }
+    ]
   },
   {
     "id": "bee",
@@ -66,7 +94,7 @@
         "url": "https://doi.org/10.1038/nature03526"
       }
     ],
-    "notice": "Значењето на 16:69 не е медицинска гаранција за лекување. Медот не е замена за терапија.",
+    "notice": "Патот на пчелата, нејзините живеалишта и медот во 16:68–69 ги насочуваат истражувачите кон сложената навигација, танцот на пчелите, опрашувањето и составот на медот. Современите експерименти го осветлуваат начинот на кој една пчела им пренесува информации за храна на другите.",
     "extra": [],
     "photo": {
       "title": "File:Apis mellifera 2 Luc Viatour.JPG",
@@ -78,7 +106,19 @@
       "width": 1990,
       "height": 1990,
       "taxon": "Apis mellifera"
-    }
+    },
+    "related": [
+      {
+        "title": "Интелигенцијата на пчелата",
+        "url": "https://infoislamik.wordpress.com/2020/08/19/%d0%b8%d0%bd%d1%82%d0%b5%d0%bb%d0%b8%d0%b3%d0%b5%d0%bd%d1%86%d0%b8%d1%98%d0%b0%d1%82%d0%b0-%d0%bd%d0%b0-%d0%bf%d1%87%d0%b5%d0%bb%d0%b0%d1%82%d0%b0/",
+        "description": "Мирис и интелигенција кај пчелите."
+      },
+      {
+        "title": "Биди како пчела!",
+        "url": "https://infoislamik.wordpress.com/2025/07/13/%d0%b1%d0%b8%d0%b4%d0%b8-%d0%ba%d0%b0%d0%ba%d0%be-%d0%bf%d1%87%d0%b5%d0%bb%d0%b0/",
+        "description": "Куранскиот контекст на 16:68–69 и духовната поука."
+      }
+    ]
   },
   {
     "id": "mosquito",
@@ -104,7 +144,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
       }
     ],
-    "notice": "Ајетот не посочува конкретен вид ниту прави тврдење за број на органи.",
+    "notice": "Во 2:26 се наведува и најситното суштество како пример за размислување. Современите микроскопски истражувања покажуваат колку сложени се сетилата, устниот апарат и развојниот циклус на комарецот. Ајетот го насочува вниманието кон значењето и на малите организми.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/52061181/large.jpg",
@@ -112,7 +152,19 @@
       "license": "CC-BY",
       "author": "(c) Sandra H Statner, some rights reserved (CC BY)",
       "taxon": "Aedes aegypti"
-    }
+    },
+    "related": [
+      {
+        "title": "Мравката и нејзиниот пол се потенцирани во Куранот",
+        "url": "https://infoislamik.wordpress.com/2020/05/26/%d0%bc%d1%80%d0%b0%d0%b2%d0%ba%d0%b0%d1%82%d0%b0-%d0%b8-%d0%bd%d0%b5%d1%98%d0%b7%d0%b8%d0%bd%d0%b8%d0%be%d1%82-%d0%bf%d0%be%d0%bb-%d1%81%d0%b5-%d0%bf%d0%be%d1%82%d0%b5%d0%bd%d1%86%d0%b8%d1%80%d0%b0/",
+        "description": "Поврзан пример за инсектите спомнати во Куранот."
+      },
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "camel",
@@ -146,7 +198,7 @@
         "url": "https://animaldiversity.org/accounts/Camelidae/"
       }
     ],
-    "notice": "",
+    "notice": "Во 88:17 Куранот непосредно повикува да се погледне како е создадена камилата. Нејзината физиологија за штедење вода, масните резерви, широките стапала и способноста да поднесува големи температурни разлики се извонредни примери за проучување.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/105974064/large.jpg",
@@ -154,7 +206,19 @@
       "license": "CC0",
       "author": "no rights reserved",
       "taxon": "Camelus dromedarius"
-    }
+    },
+    "related": [
+      {
+        "title": "ПРЕКРАСНА ПРИКАЗНА ЗА ТРОЈЦАТА ИСРАИЛЌАНИ",
+        "url": "https://infoislamik.wordpress.com/2025/06/19/%d0%bf%d1%80%d0%b5%d0%ba%d1%80%d0%b0%d1%81%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d0%ba%d0%b0%d0%b7%d0%bd%d0%b0-%d0%b7%d0%b0-%d1%82%d1%80%d0%be%d1%98%d1%86%d0%b0%d1%82%d0%b0-%d0%b8%d1%81%d1%80%d0%b0%d0%b8/",
+        "description": "Предание за камилата и благодарноста; верски контекст."
+      },
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "cow",
@@ -196,7 +260,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/33-chapter-summary"
       }
     ],
-    "notice": "Соништата и историските раскази не се зоолошки тврдења. Млекото не се создава директно од крвта или изметот.",
+    "notice": "Покрај приказната за кравата, 16:66 го насочува вниманието кон млекото. Хранливите материи од варењето минуваат преку крвотокот до млечната жлезда, каде се создава млеко. Овој биолошки процес е особено интересен во куранскиот контекст.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/342414953/large.jpeg",
@@ -204,7 +268,19 @@
       "license": "CC0",
       "author": "no rights reserved",
       "taxon": "Bos taurus"
-    }
+    },
+    "related": [
+      {
+        "title": "Како е поделена сурата Ел Бекаре",
+        "url": "https://infoislamik.wordpress.com/2023/04/24/%d0%ba%d0%b0%d0%ba%d0%be-%d0%b5-%d0%bf%d0%be%d0%b4%d0%b5%d0%bb%d0%b5%d0%bd%d0%b0-%d1%81%d1%83%d1%80%d0%b0%d1%82%d0%b0-%d0%b5%d0%bb-%d0%b1%d0%b5%d0%ba%d0%b0%d1%80%d0%b5/",
+        "description": "Структурата и темите на сура Ел-Бекаре."
+      },
+      {
+        "title": "Куранските Корекции на Библиските Наративи: Доказ за Божествено Потекло",
+        "url": "https://infoislamik.wordpress.com/2025/08/16/%d0%ba%d1%83%d1%80%d0%b0%d0%bd%d1%81%d0%ba%d0%b8%d1%82%d0%b5-%d0%ba%d0%be%d1%80%d0%b5%d0%ba%d1%86%d0%b8%d0%b8-%d0%bd%d0%b0-%d0%b1%d0%b8%d0%b1%d0%bb%d0%b8%d1%81%d0%ba%d0%b8%d1%82%d0%b5-%d0%bd%d0%b0/",
+        "description": "Сонот за кравите во настанот со Јусуф."
+      }
+    ]
   },
   {
     "id": "spider",
@@ -226,7 +302,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
       }
     ],
-    "notice": "Сликата за слабост на домот во 29:41 не е тврдење дека пајаковата свила има мала механичка цврстина.",
+    "notice": "Сурата Ел-Анкебут (29:41) го споредува потпирањето на несигурни заштитници со домот на пајакот. Биолошката структура на мрежата, силата на свилата и животот на пајакот поттикнуваат да се размислува за разликата меѓу цврстина на материјалот и сигурност на живеалиштето.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/95588174/large.jpg",
@@ -234,7 +310,19 @@
       "license": "CC-BY",
       "author": "(c) Tina Ellegaard Poulsen, some rights reserved (CC BY)",
       "taxon": "Araneus diadematus"
-    }
+    },
+    "related": [
+      {
+        "title": "Мравката и нејзиниот пол се потенцирани во Куранот",
+        "url": "https://infoislamik.wordpress.com/2020/05/26/%d0%bc%d1%80%d0%b0%d0%b2%d0%ba%d0%b0%d1%82%d0%b0-%d0%b8-%d0%bd%d0%b5%d1%98%d0%b7%d0%b8%d0%bd%d0%b8%d0%be%d1%82-%d0%bf%d0%be%d0%bb-%d1%81%d0%b5-%d0%bf%d0%be%d1%82%d0%b5%d0%bd%d1%86%d0%b8%d1%80%d0%b0/",
+        "description": "Поврзан пример за инсектите и пајакот во куранскиот контекст."
+      },
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "fly",
@@ -256,7 +344,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
       }
     ],
-    "notice": "Ајетот е теолошка поука; не е експеримент за синтеза на органска материја.",
+    "notice": "Ајетот 22:73 ја употребува мувата како пример за моќта на создавањето. Современата биологија открива исклучително сложени сетила, движења и механизми на хранење кај овој мал организам.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/61848581/large.jpg",
@@ -264,7 +352,14 @@
       "license": "CC0",
       "author": "no rights reserved",
       "taxon": "Musca domestica"
-    }
+    },
+    "related": [
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "locust",
@@ -290,7 +385,7 @@
         "url": "https://www.fao.org/locust-watch/resources/frequently-asked-questions-%28faqs%29-about-locusts"
       }
     ],
-    "notice": "",
+    "notice": "Скакулците се споменуваат во 7:133 и 54:7. Научно е интересно што кај некои видови со зголемена густина доаѓа до промена на однесувањето и создавање големи роеви. Ова помага да го разбереме визуелниот и историскиот контекст.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/565418367/large.jpg",
@@ -298,7 +393,14 @@
       "license": "CC-BY",
       "author": "(c) Bernard DUPONT, some rights reserved (CC BY)",
       "taxon": "Schistocerca gregaria"
-    }
+    },
+    "related": [
+      {
+        "title": "Мухаммед а.с. и неговиот однос кон природата",
+        "url": "https://infoislamik.wordpress.com/2022/04/16/%d0%bc%d1%83%d1%85%d0%b0%d0%bc%d0%bc%d0%b5%d0%b4-%d0%b0-%d1%81-%d0%b8-%d0%bd%d0%b5%d0%b3%d0%be%d0%b2%d0%b8%d0%be%d1%82-%d0%be%d0%b4%d0%bd%d0%be%d1%81-%d0%ba%d0%be%d0%bd-%d0%bf%d1%80%d0%b8%d1%80%d0%be/",
+        "description": "Поширок контекст: милост и грижа кон живиот свет."
+      }
+    ]
   },
   {
     "id": "louse",
@@ -320,7 +422,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
       }
     ],
-    "notice": "Куммал не е сигурно идентификуван со конкретен современ вид паразит.",
+    "notice": "Ајетот 7:133 го наведува куммал меѓу неволјите. Толкувачите го поврзуваат зборот со ситни штетници, вклучувајќи вошки. Разновидноста на паразитските инсекти и нивните приспособувања отвораат посебна биолошка тема.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/344457320/large.jpeg",
@@ -328,7 +430,14 @@
       "license": "CC-BY-SA",
       "author": "(c) Gilles San Martin, some rights reserved (CC BY-SA)",
       "taxon": "Pediculus humanus capitis"
-    }
+    },
+    "related": [
+      {
+        "title": "Мухаммед а.с. и неговиот однос кон природата",
+        "url": "https://infoislamik.wordpress.com/2022/04/16/%d0%bc%d1%83%d1%85%d0%b0%d0%bc%d0%bc%d0%b5%d0%b4-%d0%b0-%d1%81-%d0%b8-%d0%bd%d0%b5%d0%b3%d0%be%d0%b2%d0%b8%d0%be%d1%82-%d0%be%d0%b4%d0%bd%d0%be%d1%81-%d0%ba%d0%be%d0%bd-%d0%bf%d1%80%d0%b8%d1%80%d0%be/",
+        "description": "Поширок контекст: милост и грижа кон живиот свет."
+      }
+    ]
   },
   {
     "id": "moth",
@@ -350,7 +459,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
       }
     ],
-    "notice": "Преводите на фараш се разликуваат; не наведуваме конкретен вид.",
+    "notice": "Во 101:4 луѓето се споредуваат со распрснати фараш. Толкувањата често наведуваат молци или пеперутки. Нивните движења и еколошка улога создаваат силна природна слика за размислување.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/747690872/large.jpg",
@@ -358,7 +467,14 @@
       "license": "CC-BY",
       "author": "(c) Whitney Mattila, some rights reserved (CC BY)",
       "taxon": "Lepidoptera"
-    }
+    },
+    "related": [
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "termite",
@@ -384,7 +500,7 @@
         "url": "https://quran.com/34%3A14/tafsirs/en-tafsir-maarif-ul-quran"
       }
     ],
-    "notice": "Куранот вели земно битие; термит е традиционално толкување, не сигурна таксономска идентификација.",
+    "notice": "Во 34:14 земно битие го нагризува стапот на Сулејман. Термитот е познато традиционално толкување на поимот. Неговата способност за разградување дрвенеста материја и сложената соработка со микроорганизми ја прават темата особено интересна.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/634887997/large.jpg",
@@ -392,7 +508,14 @@
       "license": "CC-BY",
       "author": "(c) Reinaldo de Oliveira Elias, some rights reserved (CC BY)",
       "taxon": "Termitoidae"
-    }
+    },
+    "related": [
+      {
+        "title": "Мухаммед а.с. и неговиот однос кон природата",
+        "url": "https://infoislamik.wordpress.com/2022/04/16/%d0%bc%d1%83%d1%85%d0%b0%d0%bc%d0%bc%d0%b5%d0%b4-%d0%b0-%d1%81-%d0%b8-%d0%bd%d0%b5%d0%b3%d0%be%d0%b2%d0%b8%d0%be%d1%82-%d0%be%d0%b4%d0%bd%d0%be%d1%81-%d0%ba%d0%be%d0%bd-%d0%bf%d1%80%d0%b8%d1%80%d0%be/",
+        "description": "Поширок контекст: милост и грижа кон живиот свет."
+      }
+    ]
   },
   {
     "id": "frog",
@@ -414,7 +537,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/29-3-amphibians"
       }
     ],
-    "notice": "",
+    "notice": "Во 7:133 жабите се наведуваат меѓу неволјите на народот на Фараонот. Нивниот животен циклус, зависноста од вода и брзото размножување под поволни услови ни помагаат да го согледаме биолошкиот контекст.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/390828145/large.jpg",
@@ -422,7 +545,14 @@
       "license": "CC-BY",
       "author": "(c) Gergely Nigg, some rights reserved (CC BY)",
       "taxon": "Rana temporaria"
-    }
+    },
+    "related": [
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "snake",
@@ -448,7 +578,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
       }
     ],
-    "notice": "Чудото со стапот е верски настан, не биолошко објаснување на преобразба во змија.",
+    "notice": "Куранот ја споменува змијата во настанот со Муса. Нејзиното движење без нозе, сетилата и сложената анатомија се посебни теми за набљудување на природата, покрај пораката на куранскиот настан.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/354096307/large.jpg",
@@ -456,7 +586,14 @@
       "license": "CC-BY",
       "author": "(c) Mila Turov, some rights reserved (CC BY)",
       "taxon": "Nerodia erythrogaster"
-    }
+    },
+    "related": [
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "fish",
@@ -494,7 +631,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
       }
     ],
-    "notice": "Хут означува риба, во расказот за Јунус не е наведен прецизен вид. Не тврди дека станува збор за одреден кит.",
+    "notice": "Расказите за Јунус и за рибата во сура Ел-Кехф поттикнуваат проучување на морските битија. Исламските истражувачи разгледуваат и големи риби и китови како можни асоцијации; самиот курански поим не го именува точниот современ вид.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/466836400/large.jpeg",
@@ -502,7 +639,19 @@
       "license": "CC-BY",
       "author": "(c) Luca Davenport-Thomas, some rights reserved (CC BY)",
       "taxon": "Actinopterygii"
-    }
+    },
+    "related": [
+      {
+        "title": "Научни чуда во приказната за Јунус, а.с.",
+        "url": "https://infoislamik.wordpress.com/2026/05/04/%d0%bd%d0%b0%d1%83%d1%87%d0%bd%d0%b8-%d1%87%d1%83%d0%b4%d0%b0-%d0%b2%d0%be-%d0%bf%d1%80%d0%b8%d0%ba%d0%b0%d0%b7%d0%bd%d0%b0%d1%82%d0%b0-%d0%b7%d0%b0-%d1%98%d1%83%d0%bd%d1%83%d1%81-%d0%b0-%d1%81/",
+        "description": "Истражување и толкување на приказната за Јунус, а.с.; предложените идентификации се разгледуваат како можности."
+      },
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "hoopoe",
@@ -532,7 +681,7 @@
         "url": "https://corpus.quran.com/concept.jsp?id=bird"
       }
     ],
-    "notice": "Расказот не е научен доказ за човечки јазик или политичко знаење кај птиците.",
+    "notice": "Во 27:20–28 пупунецот има важна улога во настанот со Сулејман. Неговото препознатливо однесување, долгите миграции кај дел од популациите и прецизното барање храна ја збогатуваат природната перспектива на ајетите.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/466801141/large.jpg",
@@ -540,7 +689,14 @@
       "license": "CC-BY",
       "author": "(c) Diego González Dopico, some rights reserved (CC BY)",
       "taxon": "Upupa epops"
-    }
+    },
+    "related": [
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "crow",
@@ -566,7 +722,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
       }
     ],
-    "notice": "",
+    "notice": "Во 5:31 гавранот е пример преку кој човекот учи како да го покрие телото. Исламската архива го разгледува ова во светло на когнитивните способности на птиците од семејството Corvidae: учење, истражување и приспособливо однесување.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/381522855/large.jpeg",
@@ -574,7 +730,14 @@
       "license": "CC-BY",
       "author": "(c) Mila C., some rights reserved (CC BY)",
       "taxon": "Corvus corax"
-    }
+    },
+    "related": [
+      {
+        "title": "Гавранот: Учителот на првото човечко достоинство",
+        "url": "https://infoislamik.wordpress.com/2025/11/17/%d0%b3%d0%b0%d0%b2%d1%80%d0%b0%d0%bd%d0%be%d1%82-%d1%83%d1%87%d0%b8%d1%82%d0%b5%d0%bb%d0%be%d1%82-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b2%d0%be%d1%82%d0%be-%d1%87%d0%be%d0%b2%d0%b5%d1%87%d0%ba%d0%be-%d0%b4/",
+        "description": "Куран 5:31 и истражувања на однесувањето на гавранот."
+      }
+    ]
   },
   {
     "id": "quail",
@@ -608,7 +771,7 @@
         "url": "https://corpus.quran.com/concept.jsp?id=quail"
       }
     ],
-    "notice": "Салва во вообичаено толкување е препелица; ајетот не наведува научен вид.",
+    "notice": "Препелицата (салва во распространетото толкување) се поврзува со храната дадена на Израилќаните. Нејзините миграции и животот на копно отвораат прашања за достапноста на храна во природата.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/93239255/large.jpg",
@@ -616,7 +779,14 @@
       "license": "CC-BY",
       "author": "(c) Christoph Moning, some rights reserved (CC BY)",
       "taxon": "Coturnix coturnix"
-    }
+    },
+    "related": [
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "birds",
@@ -654,7 +824,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
       }
     ],
-    "notice": "Не се наведува вид на птиците од сура Ел-Фил; не се поврзуваат со конкретен современ вид.",
+    "notice": "Во 16:79 и 67:19 е нагласено држењето на птиците во воздухот. Аеродинамиката на крилата, структурата на пердувите и респираторниот систем се особено занимливи за истражување; птиците во Ел-Фил остануваат неименувани по конкретен вид.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/102189130/large.jpg",
@@ -662,7 +832,19 @@
       "license": "CC0",
       "author": "no rights reserved",
       "taxon": "Phaethon lepturus"
-    }
+    },
+    "related": [
+      {
+        "title": "Гавранот: Учителот на првото човечко достоинство",
+        "url": "https://infoislamik.wordpress.com/2025/11/17/%d0%b3%d0%b0%d0%b2%d1%80%d0%b0%d0%bd%d0%be%d1%82-%d1%83%d1%87%d0%b8%d1%82%d0%b5%d0%bb%d0%be%d1%82-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b2%d0%be%d1%82%d0%be-%d1%87%d0%be%d0%b2%d0%b5%d1%87%d0%ba%d0%be-%d0%b4/",
+        "description": "Дополнителен пример за интелигенцијата на птиците."
+      },
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "elephant",
@@ -684,7 +866,7 @@
         "url": "https://animaldiversity.org/accounts/Loxodonta_africana/"
       }
     ],
-    "notice": "Видот на историскиот слон во сурата не е наведен; фотографијата е илустративна.",
+    "notice": "Сурата Ел-Фил го издвојува настанот со слонот. Проучувањето на силата, интелигенцијата, сурлата и социјалните семејства на слоновите ни овозможува пошироко да го согледаме ова впечатливо животно.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/93674728/large.jpg",
@@ -692,7 +874,19 @@
       "license": "CC-BY",
       "author": "(c) dhfischer, some rights reserved (CC BY)",
       "taxon": "Loxodonta africana"
-    }
+    },
+    "related": [
+      {
+        "title": "Гавранот: Учителот на првото човечко достоинство",
+        "url": "https://infoislamik.wordpress.com/2025/11/17/%d0%b3%d0%b0%d0%b2%d1%80%d0%b0%d0%bd%d0%be%d1%82-%d1%83%d1%87%d0%b8%d1%82%d0%b5%d0%bb%d0%be%d1%82-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b2%d0%be%d1%82%d0%be-%d1%87%d0%be%d0%b2%d0%b5%d1%87%d0%ba%d0%be-%d0%b4/",
+        "description": "Споредбен пример за животинско однесување во текстот за гавранот."
+      },
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "horse",
@@ -722,7 +916,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
       }
     ],
-    "notice": "Во 100:1 постојат толкувања за конкретната слика; 16:8 експлицитно именува коњи.",
+    "notice": "Во 16:8 коњот се спомнува како средство за јавање и украс. Брзината, мускулно-скелетниот систем и долгата историја на односот меѓу човекот и коњот даваат интересен контекст.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/46190755/large.jpg",
@@ -730,7 +924,14 @@
       "license": "CC-BY-SA",
       "author": "(c) Meghan Cassidy, some rights reserved (CC BY-SA)",
       "taxon": "Equus caballus"
-    }
+    },
+    "related": [
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "donkey",
@@ -764,7 +965,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
       }
     ],
-    "notice": "",
+    "notice": "Во 16:8 магарето е спомнато заедно со коњот и мазгата. Неговата издржливост, приспособеност на суви предели и историската улога кај луѓето заслужуваат посебно внимание.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/62914696/large.jpeg",
@@ -772,7 +973,14 @@
       "license": "CC-BY",
       "author": "(c) Mourad Harzallah, some rights reserved (CC BY)",
       "taxon": "Equus asinus"
-    }
+    },
+    "related": [
+      {
+        "title": "Мухаммед а.с. и неговиот однос кон природата",
+        "url": "https://infoislamik.wordpress.com/2022/04/16/%d0%bc%d1%83%d1%85%d0%b0%d0%bc%d0%bc%d0%b5%d0%b4-%d0%b0-%d1%81-%d0%b8-%d0%bd%d0%b5%d0%b3%d0%be%d0%b2%d0%b8%d0%be%d1%82-%d0%be%d0%b4%d0%bd%d0%be%d1%81-%d0%ba%d0%be%d0%bd-%d0%bf%d1%80%d0%b8%d1%80%d0%be/",
+        "description": "Поширок контекст: милост и грижа кон живиот свет."
+      }
+    ]
   },
   {
     "id": "mule",
@@ -798,7 +1006,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/33-chapter-summary"
       }
     ],
-    "notice": "",
+    "notice": "Во 16:8 мазгата е именувана засебно. Како хибрид на коњ и магаре, таа го насочува вниманието кон наследувањето, генетските комбинации и приспособувањето.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/121483510/large.jpg",
@@ -806,7 +1014,14 @@
       "license": "CC0",
       "author": "no rights reserved",
       "taxon": "Equus asinus × caballus"
-    }
+    },
+    "related": [
+      {
+        "title": "Мухаммед а.с. и неговиот однос кон природата",
+        "url": "https://infoislamik.wordpress.com/2022/04/16/%d0%bc%d1%83%d1%85%d0%b0%d0%bc%d0%bc%d0%b5%d0%b4-%d0%b0-%d1%81-%d0%b8-%d0%bd%d0%b5%d0%b3%d0%be%d0%b2%d0%b8%d0%be%d1%82-%d0%be%d0%b4%d0%bd%d0%be%d1%81-%d0%ba%d0%be%d0%bd-%d0%bf%d1%80%d0%b8%d1%80%d0%be/",
+        "description": "Поширок контекст: милост и грижа кон живиот свет."
+      }
+    ]
   },
   {
     "id": "sheep",
@@ -840,7 +1055,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
       }
     ],
-    "notice": "",
+    "notice": "Куранот ја споменува овцата меѓу добитокот. Варењето растителна храна со помош на микроорганизми, волната, стадното однесување и улогата во животот на човекот се интересни за истражување.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/632127409/large.jpg",
@@ -848,7 +1063,19 @@
       "license": "CC-BY-SA",
       "author": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
       "taxon": "Ovis aries"
-    }
+    },
+    "related": [
+      {
+        "title": "Прописи на колењето Курбан",
+        "url": "https://infoislamik.wordpress.com/2020/07/02/%d0%bf%d1%80%d0%be%d0%bf%d0%b8%d1%81%d0%b8-%d0%bd%d0%b0-%d0%ba%d0%be%d0%bb%d0%b5%d1%9a%d0%b5%d1%82%d0%be-%d0%ba%d1%83%d1%80%d0%b1%d0%b0%d0%bd/",
+        "description": "Верски контекст: курбанот и овцата."
+      },
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "goat",
@@ -870,7 +1097,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
       }
     ],
-    "notice": "",
+    "notice": "Во 6:143 се спомнува козата. Нејзината приспособливост на разновидна храна и карпести средини, како и значењето на добитокот за исхраната, ја поврзуваат природата со животот на луѓето.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/262088806/large.jpeg",
@@ -878,7 +1105,19 @@
       "license": "CC-BY",
       "author": "(c) Mourad Harzallah, some rights reserved (CC BY)",
       "taxon": "Capra hircus"
-    }
+    },
+    "related": [
+      {
+        "title": "Прописи на колењето Курбан",
+        "url": "https://infoislamik.wordpress.com/2020/07/02/%d0%bf%d1%80%d0%be%d0%bf%d0%b8%d1%81%d0%b8-%d0%bd%d0%b0-%d0%ba%d0%be%d0%bb%d0%b5%d1%9a%d0%b5%d1%82%d0%be-%d0%ba%d1%83%d1%80%d0%b1%d0%b0%d0%bd/",
+        "description": "Верски контекст: добитокот и курбанот."
+      },
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "dog",
@@ -916,7 +1155,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
       }
     ],
-    "notice": "Не извлекуваме нови верски правни прописи од биологијата.",
+    "notice": "Кучето во сура Ел-Кехф и во други ајети има различни контексти. Неговиот извонреден мирис, учењето и социјалното однесување се теми што го збогатуваат проучувањето на животинскиот свет.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/12445801/large.jpeg",
@@ -924,7 +1163,14 @@
       "license": "CC-BY-SA",
       "author": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
       "taxon": "Canis familiaris"
-    }
+    },
+    "related": [
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "wolf",
@@ -950,7 +1196,7 @@
         "url": "https://animaldiversity.org/accounts/Canis_lupus/"
       }
     ],
-    "notice": "Расказот за Јусуф не е биолошко тврдење за опасноста од сите волци.",
+    "notice": "Во сура Јусуф, волкот се спомнува во семејниот настан. Денешното проучување на волците открива и социјална организација, комуникација и важна улога во екосистемите.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/163256576/large.jpg",
@@ -958,7 +1204,14 @@
       "license": "CC-BY",
       "author": "(c) Andrew Simon, some rights reserved (CC BY)",
       "taxon": "Canis lupus lupus"
-    }
+    },
+    "related": [
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "monkey",
@@ -988,7 +1241,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
       }
     ],
-    "notice": "Верскиот расказ не е експериментален доказ за еволутивна преобразба, ниту основа да се навредуваат луѓе или верски групи.",
+    "notice": "Куранот го спомнува мајмунот во посебен верски контекст. Современите истражувања на приматите ја отвораат темата за учење, памтење, социјални односи и особеностите на човечкото знаење.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/12609944/large.jpeg",
@@ -996,7 +1249,19 @@
       "license": "CC0",
       "author": "no rights reserved",
       "taxon": "Macaca sylvanus"
-    }
+    },
+    "related": [
+      {
+        "title": "Способноста на човекот да поставува прашања и да истражува: разлика помеѓу човек и мајмун",
+        "url": "https://infoislamik.wordpress.com/2024/11/05/%d1%81%d0%bf%d0%be%d1%81%d0%be%d0%b1%d0%bd%d0%be%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d1%87%d0%be%d0%b2%d0%b5%d0%ba%d0%be%d1%82-%d0%b4%d0%b0-%d0%bf%d0%be%d1%81%d1%82%d0%b0%d0%b2%d1%83%d0%b2%d0%b0-%d0%bf/",
+        "description": "Истражување на човечкото познание и споредба со приматите."
+      },
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Поширок контекст: животните и природата како Божји знак."
+      }
+    ]
   },
   {
     "id": "pig",
@@ -1030,7 +1295,7 @@
         "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
       }
     ],
-    "notice": "Верската забрана не значи дека животното нема биолошка улога; не се тврди дека секој контакт со свиња е медицинска опасност.",
+    "notice": "Свињата се спомнува во ајетите за исхраната. Нејзината физиологија, сештојадност и приспособување се биолошки теми, додека ајетите се однесуваат на верската забрана.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/34825790/large.jpg",
@@ -1038,7 +1303,14 @@
       "license": "CC-BY",
       "author": "(c) Cullen Hanks, some rights reserved (CC BY)",
       "taxon": "Sus scrofa domesticus"
-    }
+    },
+    "related": [
+      {
+        "title": "Мухаммед а.с. и неговиот однос кон природата",
+        "url": "https://infoislamik.wordpress.com/2022/04/16/%d0%bc%d1%83%d1%85%d0%b0%d0%bc%d0%bc%d0%b5%d0%b4-%d0%b0-%d1%81-%d0%b8-%d0%bd%d0%b5%d0%b3%d0%be%d0%b2%d0%b8%d0%be%d1%82-%d0%be%d0%b4%d0%bd%d0%be%d1%81-%d0%ba%d0%be%d0%bd-%d0%bf%d1%80%d0%b8%d1%80%d0%be/",
+        "description": "Поширок контекст: милост и грижа кон живиот свет."
+      }
+    ]
   },
   {
     "id": "lion",
@@ -1064,7 +1336,7 @@
         "url": "https://quran.com/74%3A50/tafsirs/en-tafsir-maarif-ul-quran"
       }
     ],
-    "notice": "Касвара може да означува лав, ловец или стрелец; не е сигурно единствено толкување.",
+    "notice": "Касвара во 74:50–51 се толкува како лав или ловец. Сликата на животни што бегаат од опасност поттикнува проучување на однесувањето на пленот и предаторите, како и јазичната сила на споредбата.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/300761357/large.jpg",
@@ -1072,7 +1344,14 @@
       "license": "CC-BY-SA",
       "author": "(c) David Knox, some rights reserved (CC BY-SA)",
       "taxon": "Panthera leo melanochaita"
-    }
+    },
+    "related": [
+      {
+        "title": "Мухаммед а.с. и неговиот однос кон природата",
+        "url": "https://infoislamik.wordpress.com/2022/04/16/%d0%bc%d1%83%d1%85%d0%b0%d0%bc%d0%bc%d0%b5%d0%b4-%d0%b0-%d1%81-%d0%b8-%d0%bd%d0%b5%d0%b3%d0%be%d0%b2%d0%b8%d0%be%d1%82-%d0%be%d0%b4%d0%bd%d0%be%d1%81-%d0%ba%d0%be%d0%bd-%d0%bf%d1%80%d0%b8%d1%80%d0%be/",
+        "description": "Поширок контекст: милост и грижа кон живиот свет."
+      }
+    ]
   },
   {
     "id": "clay",
@@ -1118,10 +1397,22 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body"
       }
     ],
-    "notice": "Куранскиот текст е верско тврдење за создавањето. Споредбата на хемиски елементи не докажува лабораториски дека човекот е направен од конкретен минерал.",
+    "notice": "Во 23:12 се спомнува создавање од избрана глина. Исламските истражувачи го поврзуваат овој ајет со составот на земјените материјали и елементите во човечкото тело. Посебна научна тема е и улогата на глинените минерали како можна средина за рани биохемиски реакции; таа останува предмет на истражување.",
     "extra": [
       "Каолинит – идеализирана формула: Al₂Si₂O₅(OH)₄. Реалните глини се смеси.",
       "Кислородот е присутен и во минералите и во телото, но јаглеродот и азотот се суштински за органската материја."
+    ],
+    "related": [
+      {
+        "title": "Научниците тврдат дека човекот сепак е настанат од глина",
+        "url": "https://infoislamik.wordpress.com/2022/07/22/%d0%bd%d0%b0%d1%83%d1%87%d0%bd%d0%b8%d1%86%d0%b8%d1%82%d0%b5-%d1%82%d0%b2%d1%80%d0%b4%d0%b0%d1%82-%d0%b4%d0%b5%d0%ba%d0%b0-%d1%87%d0%be%d0%b2%d0%b5%d0%ba%d0%be%d1%82-%d1%81%d0%b5%d0%bf%d0%b0%d0%ba/",
+        "description": "Архивски текст за улогата на глината во раните биохемиски процеси; истражувачка хипотеза."
+      },
+      {
+        "title": "Создавање во парови и создавање на човекот",
+        "url": "https://infoislamik.wordpress.com/2019/11/24/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5-%d0%b2%d0%be-%d0%bf%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%b8-%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5-%d0%bd%d0%b0-%d1%87%d0%be%d0%b2/",
+        "description": "Куран 23:12–14 и човечкото создавање."
+      }
     ]
   },
   {
@@ -1156,8 +1447,25 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-5-embryonic-development-of-the-axial-skeleton"
       }
     ],
-    "notice": "Куранските поими не се идентични со сите модерни ембриолошки термини. Не тврдиме дека коските во целост се развиваат пред мускулите.",
-    "extra": []
+    "notice": "Во 23:13–14 човечкиот развој е прикажан во последователни фази. Исламските истражувачи ги разгледуваат поимите нутфа, алака и мудга во светло на ембриологијата. Современите снимки и микроскопски набљудувања овозможуваат да се проучат сложените и делумно преклопени развојни процеси.",
+    "extra": [],
+    "related": [
+      {
+        "title": "Создавање во парови и создавање на човекот",
+        "url": "https://infoislamik.wordpress.com/2019/11/24/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5-%d0%b2%d0%be-%d0%bf%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%b8-%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5-%d0%bd%d0%b0-%d1%87%d0%be%d0%b2/",
+        "description": "Куранските фази на човечкиот развој."
+      },
+      {
+        "title": "Научни перспективи на Куранот: Биологија",
+        "url": "https://infoislamik.wordpress.com/2024/07/25/%d0%bd%d0%b0%d1%83%d1%87%d0%bd%d0%b8-%d0%bf%d0%b5%d1%80%d1%81%d0%bf%d0%b5%d0%ba%d1%82%d0%b8%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%ba%d1%83%d1%80%d0%b0%d0%bd%d0%be%d1%82-%d0%b1%d0%b8%d0%be%d0%bb%d0%be%d0%b3/",
+        "description": "Биолошки перспективи и ембриологија."
+      },
+      {
+        "title": "Божественото Потекло на Човекот: Разумот, Смирението и Симболиката на Создавањето",
+        "url": "https://infoislamik.wordpress.com/2025/11/03/%d0%b1%d0%be%d0%b6%d0%b5%d1%81%d1%82%d0%b2%d0%b5%d0%bd%d0%be%d1%82%d0%be-%d0%bf%d0%be%d1%82%d0%b5%d0%ba%d0%bb%d0%be-%d0%bd%d0%b0-%d1%87%d0%be%d0%b2%d0%b5%d0%ba%d0%be%d1%82-%d1%80%d0%b0%d0%b7%d1%83/",
+        "description": "Толкување на ајетите за човечкото потекло."
+      }
+    ]
   },
   {
     "id": "heart",
@@ -1191,8 +1499,20 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-5-development-of-the-heart"
       }
     ],
-    "notice": "Духовната употреба на срцето во ајетите се разликува од физиолошката пумпна функција. Не тврди дека срцето е центар на мислење во медицинска смисла.",
-    "extra": []
+    "notice": "Во 22:46 срцето е поврзано со разбирањето и духовната свесност. Човечкото срце има извонредна физиолошка улога, а во исламската мисла срцето е и образ за внатрешниот духовен живот. Двете перспективи поттикнуваат размислување за човекот.",
+    "extra": [],
+    "related": [
+      {
+        "title": "Срцето како огледало на Божествените својства",
+        "url": "https://infoislamik.wordpress.com/2026/12/05/%d1%81%d1%80%d1%86%d0%b5%d1%82%d0%be-%d0%ba%d0%b0%d0%ba%d0%be-%d0%be%d0%b3%d0%bb%d0%b5%d0%b4%d0%b0%d0%bb%d0%be-%d0%bd%d0%b0-%d0%b1%d0%be%d0%b6%d0%b5%d1%81%d1%82%d0%b2%d0%b5%d0%bd%d0%b8%d1%82%d0%b5/",
+        "description": "Духовниот контекст на срцето."
+      },
+      {
+        "title": "Длабочините на океанот и длабочините на срцето — Поуки од Кур’анот",
+        "url": "https://infoislamik.wordpress.com/2025/08/11/%d0%b4%d0%bb%d0%b0%d0%b1%d0%be%d1%87%d0%b8%d0%bd%d0%b8%d1%82%d0%b5-%d0%bd%d0%b0-%d0%be%d0%ba%d0%b5%d0%b0%d0%bd%d0%be%d1%82-%d0%b8-%d0%b4%d0%bb%d0%b0%d0%b1%d0%be%d1%87%d0%b8%d0%bd%d0%b8%d1%82%d0%b5/",
+        "description": "Духовна поука за срцето преку слика на океанските длабочини."
+      }
+    ]
   },
   {
     "id": "eye",
@@ -1222,8 +1542,15 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
       }
     ],
-    "notice": "",
-    "extra": []
+    "notice": "Куранот го издвојува видот како дар. Прецизната оптика на окото, преобразбата на светлината во нервни сигнали и работата на мозокот ја откриваат сложеноста на гледањето. Делата на Ибн ал-Хајтам се историски пример за проучувањето на светлината и видот.",
+    "extra": [],
+    "related": [
+      {
+        "title": "Зошто камерата ја превртува сликата? Ибн ал-Хајтам и науката на проверувањето",
+        "url": "https://infoislamik.wordpress.com/2026/12/28/zoshto-kamerata-ja-prevrtuva-slikata-ibn-al-hajtam/",
+        "description": "Ибн ал-Хајтам, светлината, видот и експериментот."
+      }
+    ]
   },
   {
     "id": "ear",
@@ -1249,8 +1576,15 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
       }
     ],
-    "notice": "",
-    "extra": []
+    "notice": "Во куранските ајети слухот се издвојува како способност и дар. Современата наука го открива извонредното устројство на увото, вклучувајќи отоконии, кохлеа и органи за рамнотежа. Исламските истражувачи токму овие структури ги разгледуваат во поврзаните текстови.",
+    "extra": [],
+    "related": [
+      {
+        "title": "Микроскопските камења во нашите уши: Како Куранот го најави чудото на рамнотежата",
+        "url": "https://infoislamik.wordpress.com/2026/10/08/%d0%bc%d0%b8%d0%ba%d1%80%d0%be%d1%81%d0%ba%d0%be%d0%bf%d1%81%d0%ba%d0%b8%d1%82%d0%b5-%d0%ba%d0%b0%d0%bc%d0%b5%d1%9a%d0%b0-%d0%b2%d0%be-%d0%bd%d0%b0%d1%88%d0%b8%d1%82%d0%b5-%d1%83%d1%88%d0%b8-%d0%ba/",
+        "description": "Отокониите, увото и рамнотежата."
+      }
+    ]
   },
   {
     "id": "skin",
@@ -1276,8 +1610,15 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system"
       }
     ],
-    "notice": "Куранот не е медицински протокол; биологијата не ја докажува природата на верската казна.",
-    "extra": []
+    "notice": "Кожата се спомнува во 4:56. Денес знаеме дека кожата е сложен сетилен орган со рецептори за допир, температура и потенцијално оштетување. Особено интересно е како нервните завршетоци се поврзуваат со централниот нервен систем.",
+    "extra": [],
+    "related": [
+      {
+        "title": "ПРЕКРАСНА ПРИКАЗНА ЗА ТРОЈЦАТА ИСРАИЛЌАНИ",
+        "url": "https://infoislamik.wordpress.com/2025/06/19/%d0%bf%d1%80%d0%b5%d0%ba%d1%80%d0%b0%d1%81%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d0%ba%d0%b0%d0%b7%d0%bd%d0%b0-%d0%b7%d0%b0-%d1%82%d1%80%d0%be%d1%98%d1%86%d0%b0%d1%82%d0%b0-%d0%b8%d1%81%d1%80%d0%b0%d0%b8/",
+        "description": "Предание за човек со кожна болест; верски контекст."
+      }
+    ]
   },
   {
     "id": "bone",
@@ -1311,8 +1652,20 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
       }
     ],
-    "notice": "",
-    "extra": []
+    "notice": "Во 75:3–4 и 23:14 се спомнуваат коските. Проучувањето на нивниот раст, обновување, минерален состав, зглобови и поврзаноста со мускулите ја открива сложеноста на човечката анатомија.",
+    "extra": [],
+    "related": [
+      {
+        "title": "Создавање во парови и создавање на човекот",
+        "url": "https://infoislamik.wordpress.com/2019/11/24/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5-%d0%b2%d0%be-%d0%bf%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%b8-%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5-%d0%bd%d0%b0-%d1%87%d0%be%d0%b2/",
+        "description": "Коските во ајетот за развојот."
+      },
+      {
+        "title": "Научно и медицинско чудо на 360 зглобови спомнати во хадис на Пратеникот а.с.",
+        "url": "https://infoislamik.wordpress.com/2019/12/05/%d0%bd%d0%b0%d1%83%d1%87%d0%bd%d0%be-%d0%b8-%d0%bc%d0%b5%d0%b4%d0%b8%d1%86%d0%b8%d0%bd%d1%81%d0%ba%d0%be-%d1%87%d1%83%d0%b4%d0%be-%d0%bd%d0%b0-360-%d0%b7%d0%b3%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%b8/",
+        "description": "Поврзана тема за зглобовите во хадисот."
+      }
+    ]
   },
   {
     "id": "hand",
@@ -1342,8 +1695,15 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system"
       }
     ],
-    "notice": "75:4 не е тврдење дека првпат е откриена идентификација со отпечатоци; поуката е за воскресението.",
-    "extra": []
+    "notice": "Во 75:4 се нагласени и врвовите на прстите во контекст на воскресението. Исламските истражувачи ги поврзуваат со уникатноста на телесните особености. Папиларните линии, финиот допир и сложената анатомија на раката се особено интересни.",
+    "extra": [],
+    "related": [
+      {
+        "title": "Научно и медицинско чудо на 360 зглобови спомнати во хадис на Пратеникот а.с.",
+        "url": "https://infoislamik.wordpress.com/2019/12/05/%d0%bd%d0%b0%d1%83%d1%87%d0%bd%d0%be-%d0%b8-%d0%bc%d0%b5%d0%b4%d0%b8%d1%86%d0%b8%d0%bd%d1%81%d0%ba%d0%be-%d1%87%d1%83%d0%b4%d0%be-%d0%bd%d0%b0-360-%d0%b7%d0%b3%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%b8/",
+        "description": "Поврзана анатомска тема: зглобовите на човекот."
+      }
+    ]
   },
   {
     "id": "tongue",
@@ -1373,8 +1733,15 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body"
       }
     ],
-    "notice": "",
-    "extra": []
+    "notice": "Во 90:9 се спомнуваат јазикот и усните. Овие мали, координирани структури овозможуваат говор, вкус, голтање и изразување. Јазикот како средство за знаење и комуникација е централна тема во исламската традиција.",
+    "extra": [],
+    "related": [
+      {
+        "title": "Чудата во Куранот: Природа и Когниција",
+        "url": "https://infoislamik.wordpress.com/2024/07/03/%d1%87%d1%83%d0%b4%d0%b0%d1%82%d0%b0-%d0%b2%d0%be-%d0%ba%d1%83%d1%80%d0%b0%d0%bd%d0%be%d1%82-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0-%d0%b8-%d0%ba%d0%be%d0%b3%d0%bd%d0%b8%d1%86%d0%b8%d1%98%d0%b0/",
+        "description": "Поширок контекст за човечката когниција и разбирањето."
+      }
+    ]
   },
   {
     "id": "blood",
@@ -1408,8 +1775,15 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system"
       }
     ],
-    "notice": "Ајетите не се медицински совет или анатомски учебник.",
-    "extra": []
+    "notice": "Крвта се спомнува во различни курански контексти. Современата хематологија ги проучува нејзините улоги во доставување кислород, згрутчување и имунитет. Ова поттикнува размислување за поврзаноста на телесните системи.",
+    "extra": [],
+    "related": [
+      {
+        "title": "Аллахово чудо на создавање – имунолошкиот систем на човекот",
+        "url": "https://infoislamik.wordpress.com/2019/03/31/2253/",
+        "description": "Поврзан телесен систем: имунитетот."
+      }
+    ]
   },
   {
     "id": "water",
@@ -1443,8 +1817,15 @@
         "url": "https://openstax.org/books/biology-2e/pages/33-chapter-summary"
       }
     ],
-    "notice": "Научната улога на водата не е доказ за конкретен метафизички механизам на создавањето.",
-    "extra": []
+    "notice": "Во 21:30 водата е поврзана со секое живо суштество. Современата биохемија ја открива нејзината улога како растворувач, средина за молекуларни реакции и неопходна компонента на клетките. Тоа е плодна тема за научно и духовно размислување.",
+    "extra": [],
+    "related": [
+      {
+        "title": "Научни перспективи на Куранот: Биологија",
+        "url": "https://infoislamik.wordpress.com/2024/07/25/%d0%bd%d0%b0%d1%83%d1%87%d0%bd%d0%b8-%d0%bf%d0%b5%d1%80%d1%81%d0%bf%d0%b5%d0%ba%d1%82%d0%b8%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%ba%d1%83%d1%80%d0%b0%d0%bd%d0%be%d1%82-%d0%b1%d0%b8%d0%be%d0%bb%d0%be%d0%b3/",
+        "description": "Биологија: водата и живите суштества, вклучително 21:30."
+      }
+    ]
   },
   {
     "id": "plants",
@@ -1478,7 +1859,7 @@
         "url": "https://openstax.org/books/biology/pages/1-2-themes-and-concepts-of-biology"
       }
     ],
-    "notice": "Ова е почетна заедничка картичка; поединечните растенија ќе се обработуваат со посебни страници.",
+    "notice": "Куранот повеќепати ги спомнува растот, плодовите и паровите кај растенијата. Фотосинтезата, размножувањето, ртењето и опрашувањето се извонредни процеси што ги проучува современата ботаника.",
     "extra": [],
     "photo": {
       "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/687346501/large.jpg",
@@ -1486,7 +1867,19 @@
       "license": "CC-BY",
       "author": "(c) zebedeugalinha, some rights reserved (CC BY)",
       "taxon": "Olea europaea europaea"
-    }
+    },
+    "related": [
+      {
+        "title": "Научни перспективи на Куранот: Биологија",
+        "url": "https://infoislamik.wordpress.com/2024/07/25/%d0%bd%d0%b0%d1%83%d1%87%d0%bd%d0%b8-%d0%bf%d0%b5%d1%80%d1%81%d0%bf%d0%b5%d0%ba%d1%82%d0%b8%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%ba%d1%83%d1%80%d0%b0%d0%bd%d0%be%d1%82-%d0%b1%d0%b8%d0%be%d0%bb%d0%be%d0%b3/",
+        "description": "Биолошки перспективи за размножувањето кај растенијата."
+      },
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Куранските знаци во растот, плодовите и опрашувањето."
+      }
+    ]
   },
   {
     "id": "wild",
@@ -1520,8 +1913,20 @@
         "url": "https://openstax.org/books/biology-2e/pages/45-chapter-summary"
       }
     ],
-    "notice": "Овие се општи поими а не конкретни видови. Не се додаваат животни кои не се сигурно именувани само според претпоставка.",
-    "extra": []
+    "notice": "Во 6:38 животните и птиците се опишани како заедници. Екологијата и етологијата денес проучуваат социјални групи, комуникација, меѓувидови односи и рамнотежа на екосистемите.",
+    "extra": [],
+    "related": [
+      {
+        "title": "Создавањето на природата како Божји знак",
+        "url": "https://infoislamik.wordpress.com/2020/09/23/%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%9a%d0%b5%d1%82%d0%be-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0%d1%82%d0%b0-%d0%ba%d0%b0%d0%ba%d0%be-%d0%b1%d0%be%d0%b6%d1%98%d0%b8-%d0%b7/",
+        "description": "Животинските и растителните заедници во природата."
+      },
+      {
+        "title": "Мухаммед а.с. и неговиот однос кон природата",
+        "url": "https://infoislamik.wordpress.com/2022/04/16/%d0%bc%d1%83%d1%85%d0%b0%d0%bc%d0%bc%d0%b5%d0%b4-%d0%b0-%d1%81-%d0%b8-%d0%bd%d0%b5%d0%b3%d0%be%d0%b2%d0%b8%d0%be%d1%82-%d0%be%d0%b4%d0%bd%d0%be%d1%81-%d0%ba%d0%be%d0%bd-%d0%bf%d1%80%d0%b8%d1%80%d0%be/",
+        "description": "Односот на Пратеникот кон живите суштества."
+      }
+    ]
   },
   {
     "id": "nose",
@@ -1551,7 +1956,14 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body"
       }
     ],
-    "notice": "96:15–16 не именува одреден мозочен центар за лажење. 5:45 е правен контекст, не медицински совет.",
-    "extra": []
+    "notice": "Во 5:45 се наведени носот и забот, а во 96:15–16 челото во морален контекст. Нивните телесни функции, сетилата, нервниот систем и човечкото однесување се одделни, но поврзани теми за размислување.",
+    "extra": [],
+    "related": [
+      {
+        "title": "Чудата во Куранот: Природа и Когниција",
+        "url": "https://infoislamik.wordpress.com/2024/07/03/%d1%87%d1%83%d0%b4%d0%b0%d1%82%d0%b0-%d0%b2%d0%be-%d0%ba%d1%83%d1%80%d0%b0%d0%bd%d0%be%d1%82-%d0%bf%d1%80%d0%b8%d1%80%d0%be%d0%b4%d0%b0-%d0%b8-%d0%ba%d0%be%d0%b3%d0%bd%d0%b8%d1%86%d0%b8%d1%98%d0%b0/",
+        "description": "Поширок контекст за когнитивните способности на човекот."
+      }
+    ]
   }
 ]
