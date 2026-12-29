@@ -1,0 +1,1557 @@
+[
+  {
+    "id": "ant",
+    "name": "Мравка",
+    "group": "Безрбетници",
+    "scientific": "Formicidae",
+    "verses": [
+      {
+        "ref": "27:18",
+        "context": "Во долината на мравките, мравката ги предупредува другите да влезат во живеалиштата за Сулејман и неговата војска да не ги згазат ненамерно."
+      },
+      {
+        "ref": "27:19",
+        "context": "Сулејман ја разбира пораката и се обраќа со благодарност кон Аллах."
+      }
+    ],
+    "features": "Има три главни телесни делови, шест нозе, антени и надворешен скелет. Многу видови се ориентираат преку хемиски траги.",
+    "organization": "Колонија со репродуктивни единки и работнички; задачите се распределуваат динамично. Јајце → ларва → кукла → возрасна мравка.",
+    "importance": "Улога во разградување органска материја, движење почва, ширење семиња и регулирање бројност на други безрбетници. Експерименти со Pheidole megacephala покажале колективен избор меѓу извори на храна при менување услови.",
+    "sources": [
+      {
+        "title": "Универзитетски зоолошки профил",
+        "url": "https://animaldiversity.org/accounts/Formicidae/"
+      },
+      {
+        "title": "Експеримент: Proceedings of the Royal Society B (2009)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2817102/"
+      }
+    ],
+    "notice": "Куранскиот настан е верски расказ; научните докази за хемиска комуникација не се доказ за човечки говор кај мравките.",
+    "extra": [],
+    "photo": {
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Portrait_of_an_ant%2C_profile_view.jpg/960px-Portrait_of_an_ant%2C_profile_view.jpg",
+      "file": "https://commons.wikimedia.org/wiki/File:Portrait_of_an_ant,_profile_view.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Retro Lenses",
+      "taxon": "Formicidae"
+    }
+  },
+  {
+    "id": "bee",
+    "name": "Пчела",
+    "group": "Безрбетници",
+    "scientific": "Apis mellifera – медоносна пчела",
+    "verses": [
+      {
+        "ref": "16:68",
+        "context": "На пчелата ѝ е дадена насока за живеалишта во планините, дрвјата и човечките градби."
+      },
+      {
+        "ref": "16:69",
+        "context": "Се спомнува патот на пчелата и разнобојниот производ од кој луѓето имаат корист."
+      }
+    ],
+    "features": "Пчелата има шест нозе, сложени очи, антени и две двојки крила. Собира нектар и полен; дел од нектарот се преработува во мед.",
+    "organization": "Медоносната пчела живее во семејство: матица, работнички и трутови. Работничките се грижат за потомството, градат саќе и собираат храна.",
+    "importance": "Опрашувањето придонесува за репродукција на многу цветни растенија. Riley и соработници, Nature 2005, со радар покажале дека пчелите ја користат насоката и далечината кодирани во танцот.",
+    "sources": [
+      {
+        "title": "Медоносна пчела",
+        "url": "https://animaldiversity.org/accounts/Apis_mellifera/"
+      },
+      {
+        "title": "Радарски експеримент Nature, 2005",
+        "url": "https://doi.org/10.1038/nature03526"
+      }
+    ],
+    "notice": "Значењето на 16:69 не е медицинска гаранција за лекување. Медот не е замена за терапија.",
+    "extra": [],
+    "photo": {
+      "title": "File:Apis mellifera 2 Luc Viatour.JPG",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Apis_mellifera_2_Luc_Viatour.JPG/960px-Apis_mellifera_2_Luc_Viatour.JPG",
+      "file": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_2_Luc_Viatour.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Luc Viatour",
+      "width": 1990,
+      "height": 1990,
+      "taxon": "Apis mellifera"
+    }
+  },
+  {
+    "id": "mosquito",
+    "name": "Комарец",
+    "group": "Безрбетници",
+    "scientific": "Culicidae; пример Aedes aegypti",
+    "verses": [
+      {
+        "ref": "2:26",
+        "context": "Комарецот е наведен како пример во поуката дека и најмалите битија можат да послужат како поука."
+      }
+    ],
+    "features": "Мало двокрилно инсектно тело: глава, гради и стомак, шест нозе и осетливи антени. Кај Aedes женките земаат крв за создавање јајца.",
+    "organization": "Јајце → водна ларва → водна кукла → летечка возрасна единка; времетраењето зависи од видот и условите.",
+    "importance": "Ларвите се дел од водните синџири на исхрана; возрасните се храна за други животни. Некои видови пренесуваат причинители на болести, па безбедното спречување размножување е важно.",
+    "sources": [
+      {
+        "title": "CDC – животен циклус на Aedes",
+        "url": "https://www.cdc.gov/mosquitoes/about/life-cycle-of-Aedes-mosquitoes.html"
+      },
+      {
+        "title": "Анатомија на членконоги",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ],
+    "notice": "Ајетот не посочува конкретен вид ниту прави тврдење за број на органи.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/52061181/large.jpg",
+      "file": "https://www.inaturalist.org/photos/52061181",
+      "license": "CC-BY",
+      "author": "(c) Sandra H Statner, some rights reserved (CC BY)",
+      "taxon": "Aedes aegypti"
+    }
+  },
+  {
+    "id": "camel",
+    "name": "Камила",
+    "group": "Цицачи",
+    "scientific": "Camelus dromedarius",
+    "verses": [
+      {
+        "ref": "88:17",
+        "context": "Се повикува човекот да размисли за создаденоста на камилите."
+      },
+      {
+        "ref": "7:73",
+        "context": "Камилата е знак во расказот за Салих и народот Семуд."
+      },
+      {
+        "ref": "6:144",
+        "context": "Камилите се спомнати меѓу домашните животни."
+      }
+    ],
+    "features": "Дромедарот има долги нозе, широки стапала, трепки и една грпка која складира масти, а не вода. Способноста за контролирано варирање на телесната температура помага да штеди вода.",
+    "organization": "Живее во социјални групи; младенчето се раѓа живо и цица. Се храни со растителна храна, вклучувајќи груби и пустински растенија.",
+    "importance": "Има историска важност за транспортот и животот во сушни предели. Набљудувањата на физиологијата ги објаснуваат адаптациите на топлина и ограничена вода.",
+    "sources": [
+      {
+        "title": "Универзитетски профил на дромедарот",
+        "url": "https://animaldiversity.org/accounts/Camelus_dromedarius/"
+      },
+      {
+        "title": "Камилиди и приспособувања",
+        "url": "https://animaldiversity.org/accounts/Camelidae/"
+      }
+    ],
+    "notice": "",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/105974064/large.jpg",
+      "file": "https://www.inaturalist.org/photos/105974064",
+      "license": "CC0",
+      "author": "no rights reserved",
+      "taxon": "Camelus dromedarius"
+    }
+  },
+  {
+    "id": "cow",
+    "name": "Крава и теле",
+    "group": "Цицачи",
+    "scientific": "Bos taurus",
+    "verses": [
+      {
+        "ref": "2:67",
+        "context": "Муса го пренесува налогот за жртвување крава."
+      },
+      {
+        "ref": "2:68–71",
+        "context": "Народот поставува дополнителни прашања за нејзините особености."
+      },
+      {
+        "ref": "12:43",
+        "context": "Владетелот сонува седум дебели и седум слаби крави."
+      },
+      {
+        "ref": "2:51",
+        "context": "Телето е спомнато во расказот за идолопоклонството."
+      },
+      {
+        "ref": "16:66",
+        "context": "Млекото од добитокот е посочено како благодат."
+      }
+    ],
+    "features": "Кравата е преживар со повеќекоморен желудник. Микроорганизмите во бурагот разградуваат дел од растителната целулоза. Млекото го произведуваат клетки на млечната жлезда.",
+    "organization": "Стадно животно, тревопасно, со живородено теле и период на доење.",
+    "importance": "Земјоделство, млеко и други производи; истовремено бара одговорно управување со пасиштата, здравјето и благосостојбата на животните.",
+    "sources": [
+      {
+        "title": "Bos taurus",
+        "url": "https://animaldiversity.org/accounts/Bos_taurus/"
+      },
+      {
+        "title": "Анатомија и физиологија на животни",
+        "url": "https://openstax.org/books/biology-2e/pages/33-chapter-summary"
+      }
+    ],
+    "notice": "Соништата и историските раскази не се зоолошки тврдења. Млекото не се создава директно од крвта или изметот.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/342414953/large.jpeg",
+      "file": "https://www.inaturalist.org/photos/342414953",
+      "license": "CC0",
+      "author": "no rights reserved",
+      "taxon": "Bos taurus"
+    }
+  },
+  {
+    "id": "spider",
+    "name": "Пајак",
+    "group": "Безрбетници",
+    "scientific": "Arachnida; пример Araneus diadematus",
+    "verses": [
+      {
+        "ref": "29:41",
+        "context": "Пајаковата куќа е слика за несигурноста на потпирањето на нешто друго наместо Аллах."
+      }
+    ],
+    "features": "Пајаците имаат осум нозе и две главни телесни области; не се инсекти. Многу видови создаваат свилени нишки со различни функции.",
+    "organization": "Јајца во заштитна вреќичка, младенчиња и возрасни единки. Дел од видовите плетат мрежи, а други активно ловат.",
+    "importance": "Ги регулираат популациите на инсекти; свилата е предмет на истражување поради механичките својства.",
+    "sources": [
+      {
+        "title": "OpenStax – членконоги",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ],
+    "notice": "Сликата за слабост на домот во 29:41 не е тврдење дека пајаковата свила има мала механичка цврстина.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/95588174/large.jpg",
+      "file": "https://www.inaturalist.org/photos/95588174",
+      "license": "CC-BY",
+      "author": "(c) Tina Ellegaard Poulsen, some rights reserved (CC BY)",
+      "taxon": "Araneus diadematus"
+    }
+  },
+  {
+    "id": "fly",
+    "name": "Мува",
+    "group": "Безрбетници",
+    "scientific": "Diptera; пример Musca domestica",
+    "verses": [
+      {
+        "ref": "22:73",
+        "context": "Со примерот на мувата се нагласува немоќта на оние што се обожуваат покрај Аллах."
+      }
+    ],
+    "features": "Има една функционална двојка крила, а другата е преобразена во органи за рамнотежа. Јаде со усни приспособени на видот храна.",
+    "organization": "Јајце, ларва, кукла и возрасна мува; многу видови имаат брз развој.",
+    "importance": "Разградување, опрашување кај определени видови, храна за други организми. Домашната мува може механички да пренесува микроорганизми.",
+    "sources": [
+      {
+        "title": "OpenStax – членконоги",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ],
+    "notice": "Ајетот е теолошка поука; не е експеримент за синтеза на органска материја.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/61848581/large.jpg",
+      "file": "https://www.inaturalist.org/photos/61848581",
+      "license": "CC0",
+      "author": "no rights reserved",
+      "taxon": "Musca domestica"
+    }
+  },
+  {
+    "id": "locust",
+    "name": "Скакулец",
+    "group": "Безрбетници",
+    "scientific": "Acrididae; Schistocerca gregaria",
+    "verses": [
+      {
+        "ref": "7:133",
+        "context": "Скакулци се спомнати како еден од знаците во расказот за фараонот."
+      },
+      {
+        "ref": "54:7",
+        "context": "Луѓето при воскресението се споредуваат со раштркани скакулци."
+      }
+    ],
+    "features": "Задните нозе се приспособени за скокање. Пустинскиот скакулец покажува промени на однесување и изглед во зависност од густината.",
+    "organization": "Јајца → нимфи → возрасни единки, без кукла. При зголемена густина можат да се образуваат групи и јата.",
+    "importance": "Храна за птици и други животни; големите јата можат да уништат земјоделски култури.",
+    "sources": [
+      {
+        "title": "FAO – Locust Watch",
+        "url": "https://www.fao.org/locust-watch/resources/frequently-asked-questions-%28faqs%29-about-locusts"
+      }
+    ],
+    "notice": "",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/565418367/large.jpg",
+      "file": "https://www.inaturalist.org/photos/565418367",
+      "license": "CC-BY",
+      "author": "(c) Bernard DUPONT, some rights reserved (CC BY)",
+      "taxon": "Schistocerca gregaria"
+    }
+  },
+  {
+    "id": "louse",
+    "name": "Вошки / ситни штетници",
+    "group": "Безрбетници",
+    "scientific": "Pediculus humanus – илустративен пример",
+    "verses": [
+      {
+        "ref": "7:133",
+        "context": "Изразот куммал е меѓу знаците во расказот за фараонот; често се преведува како вошки, но има и други толкувања."
+      }
+    ],
+    "features": "Вошките се мали бескрилни инсекти, а паразитските видови имаат структури за прицврстување на домаќинот.",
+    "organization": "Јајца → нимфи → возрасни единки; кај човечката вошка развојот е врзан со домаќинот.",
+    "importance": "Пример за паразитизам и зависност меѓу организми.",
+    "sources": [
+      {
+        "title": "Основи на членконоги",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ],
+    "notice": "Куммал не е сигурно идентификуван со конкретен современ вид паразит.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/344457320/large.jpeg",
+      "file": "https://www.inaturalist.org/photos/344457320",
+      "license": "CC-BY-SA",
+      "author": "(c) Gilles San Martin, some rights reserved (CC BY-SA)",
+      "taxon": "Pediculus humanus capitis"
+    }
+  },
+  {
+    "id": "moth",
+    "name": "Молец / пеперутка",
+    "group": "Безрбетници",
+    "scientific": "Lepidoptera – илустративно",
+    "verses": [
+      {
+        "ref": "101:4",
+        "context": "Луѓето при големиот настан се споредуваат со раштркани пеперутки или молци."
+      }
+    ],
+    "features": "Крилата се покриени со ситни лушпи. Возрасни молци од многу видови се активни ноќе.",
+    "organization": "Целосна преобразба: јајце → гасеница → кукла → возрасна единка.",
+    "importance": "Многу видови опрашуваат, а гасениците и возрасните се дел од синџирите на исхрана.",
+    "sources": [
+      {
+        "title": "OpenStax – членконоги",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ],
+    "notice": "Преводите на фараш се разликуваат; не наведуваме конкретен вид.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/747690872/large.jpg",
+      "file": "https://www.inaturalist.org/photos/747690872",
+      "license": "CC-BY",
+      "author": "(c) Whitney Mattila, some rights reserved (CC BY)",
+      "taxon": "Lepidoptera"
+    }
+  },
+  {
+    "id": "termite",
+    "name": "Земно животно / термит",
+    "group": "Безрбетници",
+    "scientific": "Termitoidae – традиционална идентификација",
+    "verses": [
+      {
+        "ref": "34:14",
+        "context": "Земно битие го изедува стапот на Сулејман; неговиот пад го открива неговото умирање."
+      }
+    ],
+    "features": "Термитите се социјални инсекти. Разградувањето на целулозата им е овозможено со ензими и симбиотски микроорганизми, зависно од видот.",
+    "organization": "Во колонијата има репродуктивни единки, работници и војници.",
+    "importance": "Разградуваат мртво дрво и враќаат хранливи материи во екосистемите; одредени видови оштетуваат градби.",
+    "sources": [
+      {
+        "title": "OpenStax – членконоги",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      },
+      {
+        "title": "Тефсир на 34:14, Ma’arif al-Qur’an",
+        "url": "https://quran.com/34%3A14/tafsirs/en-tafsir-maarif-ul-quran"
+      }
+    ],
+    "notice": "Куранот вели земно битие; термит е традиционално толкување, не сигурна таксономска идентификација.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/634887997/large.jpg",
+      "file": "https://www.inaturalist.org/photos/634887997",
+      "license": "CC-BY",
+      "author": "(c) Reinaldo de Oliveira Elias, some rights reserved (CC BY)",
+      "taxon": "Termitoidae"
+    }
+  },
+  {
+    "id": "frog",
+    "name": "Жаба",
+    "group": "Други ’рбетници",
+    "scientific": "Anura; пример Rana temporaria",
+    "verses": [
+      {
+        "ref": "7:133",
+        "context": "Жабите се наведени меѓу знаците испратени до народот на фараонот."
+      }
+    ],
+    "features": "Жабите се водоземци; кај многу видови кожата е влажна и учествува во размена на гасови.",
+    "organization": "Кај повеќето јајца во вода, полноглавци и преобразба во возрасни жаби.",
+    "importance": "Контролираат инсекти и се храна за предатори; чувствителни се на промени на живеалиштата.",
+    "sources": [
+      {
+        "title": "OpenStax – водоземци",
+        "url": "https://openstax.org/books/biology-2e/pages/29-3-amphibians"
+      }
+    ],
+    "notice": "",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/390828145/large.jpg",
+      "file": "https://www.inaturalist.org/photos/390828145",
+      "license": "CC-BY",
+      "author": "(c) Gergely Nigg, some rights reserved (CC BY)",
+      "taxon": "Rana temporaria"
+    }
+  },
+  {
+    "id": "snake",
+    "name": "Змија",
+    "group": "Други ’рбетници",
+    "scientific": "Serpentes",
+    "verses": [
+      {
+        "ref": "7:107",
+        "context": "Стапот на Муса станува змија во расказот за неговиот знак."
+      },
+      {
+        "ref": "20:20",
+        "context": "Се опишува како стапот станал змија што се движи."
+      }
+    ],
+    "features": "Издолжено тело без нозе, лушпеста кожа и високо приспособени череп и вилици. Не сите змии се отровни.",
+    "organization": "Повеќето живеат самостојно; зависно од видот несат јајца или раѓаат живи младенчиња.",
+    "importance": "Важни предатори на глодари и други животни, како и плен за поголеми предатори.",
+    "sources": [
+      {
+        "title": "OpenStax – ’рбетници",
+        "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      }
+    ],
+    "notice": "Чудото со стапот е верски настан, не биолошко објаснување на преобразба во змија.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/354096307/large.jpg",
+      "file": "https://www.inaturalist.org/photos/354096307",
+      "license": "CC-BY",
+      "author": "(c) Mila Turov, some rights reserved (CC BY)",
+      "taxon": "Nerodia erythrogaster"
+    }
+  },
+  {
+    "id": "fish",
+    "name": "Риба и голема морска риба",
+    "group": "Други ’рбетници",
+    "scientific": "Риби; конкретниот вид не е наведен",
+    "verses": [
+      {
+        "ref": "18:61",
+        "context": "Рибата од патувањето на Муса и неговиот придружник се движи во морето."
+      },
+      {
+        "ref": "18:63",
+        "context": "Придружникот се присетува на изгубената риба."
+      },
+      {
+        "ref": "7:163",
+        "context": "Рибите се спомнати во расказот за приморскиот народ и Сабатот."
+      },
+      {
+        "ref": "37:142",
+        "context": "Голема риба го проголтува Јунус."
+      },
+      {
+        "ref": "68:48",
+        "context": "Пратеникот е потсетен на сопственикот на рибата."
+      }
+    ],
+    "features": "Рибите се разновидна група водни ’рбетници; најчесто дишат преку жабри и се движат со перки. Китовите, за разлика од рибите, се цицачи со бели дробови.",
+    "organization": "Размножување со јајца кај многу видови; постојат и живородни видови. Различни видови живеат самостојно или во јата.",
+    "importance": "Клучни за водните екосистеми, синџири на исхрана и исхрана на луѓето.",
+    "sources": [
+      {
+        "title": "OpenStax – риби и други ’рбетници",
+        "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      }
+    ],
+    "notice": "Хут означува риба, во расказот за Јунус не е наведен прецизен вид. Не тврди дека станува збор за одреден кит.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/466836400/large.jpeg",
+      "file": "https://www.inaturalist.org/photos/466836400",
+      "license": "CC-BY",
+      "author": "(c) Luca Davenport-Thomas, some rights reserved (CC BY)",
+      "taxon": "Actinopterygii"
+    }
+  },
+  {
+    "id": "hoopoe",
+    "name": "Пупунец",
+    "group": "Птици",
+    "scientific": "Upupa epops",
+    "verses": [
+      {
+        "ref": "27:20",
+        "context": "Сулејман забележува дека пупунецот го нема меѓу птиците."
+      },
+      {
+        "ref": "27:22–28",
+        "context": "Птицата носи информација за Саба и добива задача во расказот."
+      }
+    ],
+    "features": "Карактеристичен венец од пердуви, долг свиткан клун и шарени крила. Бара безрбетници на почвата.",
+    "organization": "Несат јајца во шуплини; родителите се грижат за младите. Некои популации мигрираат.",
+    "importance": "Инсективорен вид со улога во природната контрола на безрбетниците.",
+    "sources": [
+      {
+        "title": "OpenStax – птици и ’рбетници",
+        "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      },
+      {
+        "title": "Курански корпус – птици",
+        "url": "https://corpus.quran.com/concept.jsp?id=bird"
+      }
+    ],
+    "notice": "Расказот не е научен доказ за човечки јазик или политичко знаење кај птиците.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/466801141/large.jpg",
+      "file": "https://www.inaturalist.org/photos/466801141",
+      "license": "CC-BY",
+      "author": "(c) Diego González Dopico, some rights reserved (CC BY)",
+      "taxon": "Upupa epops"
+    }
+  },
+  {
+    "id": "crow",
+    "name": "Гавран / врана",
+    "group": "Птици",
+    "scientific": "Corvus – пример Corvus corax",
+    "verses": [
+      {
+        "ref": "5:31",
+        "context": "Гавран копа во земјата и му покажува на синот на Адем како да го покрие телото на братот."
+      }
+    ],
+    "features": "Птиците од родот Corvus се познати по приспособливо однесување, силни клунови и разновидна храна.",
+    "organization": "Гнезда, јајца и родителска грижа; кај некои видови се набљудуваат социјални групи и учење.",
+    "importance": "Со сештојадна исхрана учествуваат во отстранување мрша, ширење семиња и регулирање други животни.",
+    "sources": [
+      {
+        "title": "Corvus corax",
+        "url": "https://animaldiversity.org/accounts/Corvus_corax/"
+      },
+      {
+        "title": "Биологија на однесување",
+        "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+      }
+    ],
+    "notice": "",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/381522855/large.jpeg",
+      "file": "https://www.inaturalist.org/photos/381522855",
+      "license": "CC-BY",
+      "author": "(c) Mila C., some rights reserved (CC BY)",
+      "taxon": "Corvus corax"
+    }
+  },
+  {
+    "id": "quail",
+    "name": "Препелица",
+    "group": "Птици",
+    "scientific": "Coturnix coturnix – пример",
+    "verses": [
+      {
+        "ref": "2:57",
+        "context": "Манна и салва се дадени како храна на народот на Муса."
+      },
+      {
+        "ref": "7:160",
+        "context": "Повторно се спомнуваат манната и салвата."
+      },
+      {
+        "ref": "20:80",
+        "context": "Се потсетува на дарувањето на манна и салва."
+      }
+    ],
+    "features": "Мала копнена птица со добро камуфлирани пердуви; мигрира во различни сезони.",
+    "organization": "Несат јајца во гнездо на земја; младите се релативно развиени по изведување.",
+    "importance": "Консумира семиња и инсекти и е дел од екосистемите на тревни и земјоделски предели.",
+    "sources": [
+      {
+        "title": "Coturnix coturnix",
+        "url": "https://animaldiversity.org/accounts/Coturnix_coturnix/"
+      },
+      {
+        "title": "Куранска онтологија – препелица",
+        "url": "https://corpus.quran.com/concept.jsp?id=quail"
+      }
+    ],
+    "notice": "Салва во вообичаено толкување е препелица; ајетот не наведува научен вид.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/93239255/large.jpg",
+      "file": "https://www.inaturalist.org/photos/93239255",
+      "license": "CC-BY",
+      "author": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "taxon": "Coturnix coturnix"
+    }
+  },
+  {
+    "id": "birds",
+    "name": "Птиците и летот",
+    "group": "Птици",
+    "scientific": "Aves",
+    "verses": [
+      {
+        "ref": "6:38",
+        "context": "Животните на земјата и птиците се спомнати како заедници."
+      },
+      {
+        "ref": "16:79",
+        "context": "Летот на птиците е повод за размислување."
+      },
+      {
+        "ref": "24:41",
+        "context": "Птиците со раширени крила се спомнати во контекст на славење на Аллах."
+      },
+      {
+        "ref": "67:19",
+        "context": "Птиците ги шират и собираат крилјата."
+      },
+      {
+        "ref": "105:3",
+        "context": "Во расказот за слонот се спомнати птици испратени во јата."
+      }
+    ],
+    "features": "Пердуви, крила, респираторен систем со воздушни вреќи кај птиците; формата на крилото и силите на воздухот се важни за летот.",
+    "organization": "Јајца и развој; различни видови имаат различни гнезда, миграција и социјални навики.",
+    "importance": "Опрашување, ширење семиња, контрола на инсекти и други улоги во природата.",
+    "sources": [
+      {
+        "title": "OpenStax – ’рбетници",
+        "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      }
+    ],
+    "notice": "Не се наведува вид на птиците од сура Ел-Фил; не се поврзуваат со конкретен современ вид.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/102189130/large.jpg",
+      "file": "https://www.inaturalist.org/photos/102189130",
+      "license": "CC0",
+      "author": "no rights reserved",
+      "taxon": "Phaethon lepturus"
+    }
+  },
+  {
+    "id": "elephant",
+    "name": "Слон",
+    "group": "Цицачи",
+    "scientific": "Elephantidae; пример Loxodonta africana",
+    "verses": [
+      {
+        "ref": "105:1",
+        "context": "Сурата Ел-Фил потсетува на настанот со луѓето на слонот."
+      }
+    ],
+    "features": "Слонот има сурла за дишење, мирис, допир и собирање храна; големи уши помагаат во размена на топлина.",
+    "organization": "Женките и младите често живеат во семејни групи; долга грижа за младите.",
+    "importance": "Големите тревопасни животни го обликуваат пределот и шират семиња; заштита од губење живеалишта е важна.",
+    "sources": [
+      {
+        "title": "Loxodonta africana",
+        "url": "https://animaldiversity.org/accounts/Loxodonta_africana/"
+      }
+    ],
+    "notice": "Видот на историскиот слон во сурата не е наведен; фотографијата е илустративна.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/93674728/large.jpg",
+      "file": "https://www.inaturalist.org/photos/93674728",
+      "license": "CC-BY",
+      "author": "(c) dhfischer, some rights reserved (CC BY)",
+      "taxon": "Loxodonta africana"
+    }
+  },
+  {
+    "id": "horse",
+    "name": "Коњ",
+    "group": "Цицачи",
+    "scientific": "Equus caballus",
+    "verses": [
+      {
+        "ref": "16:8",
+        "context": "Коњите се наведени со мазгите и магарињата како средства за јавање и украс."
+      },
+      {
+        "ref": "100:1",
+        "context": "Сурата Ел-Адијат се отвора со слика на брзо трчање; вообичаено се толкува како коњи."
+      }
+    ],
+    "features": "Коњите имаат копита, долги екстремитети, силни мускули и големи очи; се тревопасни.",
+    "organization": "Социјални групи, живородени младенчиња, доење.",
+    "importance": "Историски транспорт, земјоделие, спорт и човечко- животинска соработка.",
+    "sources": [
+      {
+        "title": "OpenStax – ’рбетници",
+        "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      },
+      {
+        "title": "Биологија на однесување",
+        "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+      }
+    ],
+    "notice": "Во 100:1 постојат толкувања за конкретната слика; 16:8 експлицитно именува коњи.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/46190755/large.jpg",
+      "file": "https://www.inaturalist.org/photos/46190755",
+      "license": "CC-BY-SA",
+      "author": "(c) Meghan Cassidy, some rights reserved (CC BY-SA)",
+      "taxon": "Equus caballus"
+    }
+  },
+  {
+    "id": "donkey",
+    "name": "Магаре",
+    "group": "Цицачи",
+    "scientific": "Equus asinus",
+    "verses": [
+      {
+        "ref": "16:8",
+        "context": "Магарињата се именувани меѓу животните за јавање."
+      },
+      {
+        "ref": "31:19",
+        "context": "Во советот на Лукман гласот на магарето е пример во повикот за умереност."
+      },
+      {
+        "ref": "62:5",
+        "context": "Магарето што носи книги е метафора за знаење без практична примена."
+      },
+      {
+        "ref": "74:50",
+        "context": "Сликата на исплашени диви магариња ја опишува реакцијата на поуката."
+      }
+    ],
+    "features": "Приспособено на суви предели; копита и големи уши, добро искористува растителна храна.",
+    "organization": "Живородени млади и мајчинска грижа; социјални односи зависно од условите.",
+    "importance": "Товарен транспорт и работа во човечки заедници; неопходна е благосостојба.",
+    "sources": [
+      {
+        "title": "OpenStax – ’рбетници",
+        "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      }
+    ],
+    "notice": "",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/62914696/large.jpeg",
+      "file": "https://www.inaturalist.org/photos/62914696",
+      "license": "CC-BY",
+      "author": "(c) Mourad Harzallah, some rights reserved (CC BY)",
+      "taxon": "Equus asinus"
+    }
+  },
+  {
+    "id": "mule",
+    "name": "Мазга",
+    "group": "Цицачи",
+    "scientific": "Equus asinus × Equus caballus",
+    "verses": [
+      {
+        "ref": "16:8",
+        "context": "Мазгите се спомнати за јавање и корист кај луѓето."
+      }
+    ],
+    "features": "Хибрид на магаре и коњ; најчесто машко магаре и женски коњ. Карактеристиките се комбинација на родителските видови.",
+    "organization": "Најчесто стерилна поради различниот број хромозоми на родителите; се одгледува под човечка грижа.",
+    "importance": "Историски товарен транспорт и работа на тешко достапни места.",
+    "sources": [
+      {
+        "title": "OpenStax – основи на животните",
+        "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      },
+      {
+        "title": "Универзитетски учебник за биологија",
+        "url": "https://openstax.org/books/biology-2e/pages/33-chapter-summary"
+      }
+    ],
+    "notice": "",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/121483510/large.jpg",
+      "file": "https://www.inaturalist.org/photos/121483510",
+      "license": "CC0",
+      "author": "no rights reserved",
+      "taxon": "Equus asinus × caballus"
+    }
+  },
+  {
+    "id": "sheep",
+    "name": "Овца",
+    "group": "Цицачи",
+    "scientific": "Ovis aries",
+    "verses": [
+      {
+        "ref": "6:143",
+        "context": "Овците се именувани меѓу паровите животни."
+      },
+      {
+        "ref": "20:18",
+        "context": "Муса ја опишува употребата на стапот за своето стадо."
+      },
+      {
+        "ref": "21:78",
+        "context": "Овците влегуваат во поле во расказот за пресуда."
+      }
+    ],
+    "features": "Преживар со волна и копита; микроорганизмите во бурагот помагаат во разградувањето на растителната храна.",
+    "organization": "Стадно животно; јагнињата се раѓаат живи и се хранат со млеко.",
+    "importance": "Волна, млеко, месо и пасишна екологија; потребно е одговорно одгледување.",
+    "sources": [
+      {
+        "title": "OpenStax – ’рбетници",
+        "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      },
+      {
+        "title": "Биологија на однесување",
+        "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+      }
+    ],
+    "notice": "",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/632127409/large.jpg",
+      "file": "https://www.inaturalist.org/photos/632127409",
+      "license": "CC-BY-SA",
+      "author": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+      "taxon": "Ovis aries"
+    }
+  },
+  {
+    "id": "goat",
+    "name": "Коза",
+    "group": "Цицачи",
+    "scientific": "Capra hircus",
+    "verses": [
+      {
+        "ref": "6:143",
+        "context": "Козите се наведени со овците, како дел од поуката против произволни забрани."
+      }
+    ],
+    "features": "Преживар со приспособени копита и способност за користење разнолика растителна храна.",
+    "organization": "Обично живее во групи; јарињата цицаат.",
+    "importance": "Млеко и други производи, особено во ридски предели. Премногу пасење може да ја оштети вегетацијата.",
+    "sources": [
+      {
+        "title": "OpenStax – ’рбетници",
+        "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      }
+    ],
+    "notice": "",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/262088806/large.jpeg",
+      "file": "https://www.inaturalist.org/photos/262088806",
+      "license": "CC-BY",
+      "author": "(c) Mourad Harzallah, some rights reserved (CC BY)",
+      "taxon": "Capra hircus"
+    }
+  },
+  {
+    "id": "dog",
+    "name": "Куче",
+    "group": "Цицачи",
+    "scientific": "Canis familiaris",
+    "verses": [
+      {
+        "ref": "18:18",
+        "context": "Кучето на луѓето од пештерата е опишано со испружени предни нозе."
+      },
+      {
+        "ref": "18:22",
+        "context": "Се спомнува во различните процени за бројот на луѓето од пештерата."
+      },
+      {
+        "ref": "7:176",
+        "context": "Задишаното куче служи како споредба во поуката."
+      },
+      {
+        "ref": "5:4",
+        "context": "Се спомнуваат обучени ловни животни; толкувањето вклучува ловечки кучиња."
+      }
+    ],
+    "features": "Силен мирис, развиен слух и социјална комуникација. Задишувањето помага при регулирање на температурата.",
+    "organization": "Живее со луѓе или во групи, учи преку искуство, младите се хранат со млеко.",
+    "importance": "Помош при пребарување и спасување, водење и чуварство, со одговорна грижа.",
+    "sources": [
+      {
+        "title": "Canis – зоолошки профил",
+        "url": "https://animaldiversity.org/accounts/Canis/"
+      },
+      {
+        "title": "Биологија на однесување",
+        "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+      }
+    ],
+    "notice": "Не извлекуваме нови верски правни прописи од биологијата.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/12445801/large.jpeg",
+      "file": "https://www.inaturalist.org/photos/12445801",
+      "license": "CC-BY-SA",
+      "author": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+      "taxon": "Canis familiaris"
+    }
+  },
+  {
+    "id": "wolf",
+    "name": "Волк",
+    "group": "Цицачи",
+    "scientific": "Canis lupus",
+    "verses": [
+      {
+        "ref": "12:13",
+        "context": "Јакуб изразува загриженост дека волк може да му наштети на Јусуф."
+      },
+      {
+        "ref": "12:17",
+        "context": "Браќата тврдат дека го изел волк; во расказот тврдењето е изговор."
+      }
+    ],
+    "features": "Волците имаат приспособени сетила, заби и екстремитети за движење.",
+    "organization": "Семејни глутници со комуникација преку мирис, држење и завивање; младите добиваат грижа.",
+    "importance": "Предатори со важни улоги во односите меѓу популациите и екосистемите.",
+    "sources": [
+      {
+        "title": "Canis lupus",
+        "url": "https://animaldiversity.org/accounts/Canis_lupus/"
+      }
+    ],
+    "notice": "Расказот за Јусуф не е биолошко тврдење за опасноста од сите волци.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/163256576/large.jpg",
+      "file": "https://www.inaturalist.org/photos/163256576",
+      "license": "CC-BY",
+      "author": "(c) Andrew Simon, some rights reserved (CC BY)",
+      "taxon": "Canis lupus lupus"
+    }
+  },
+  {
+    "id": "monkey",
+    "name": "Мајмуни",
+    "group": "Цицачи",
+    "scientific": "Primates; пример Macaca sylvanus",
+    "verses": [
+      {
+        "ref": "2:65",
+        "context": "Во контекст на прекршување на Сабатот се спомнува преобразба или поука за непослушните."
+      },
+      {
+        "ref": "7:166",
+        "context": "Повторно е наведена поуката за прекршувањето."
+      }
+    ],
+    "features": "Приматите имаат развиени сетила, социјално однесување и манипулација со предмети кај многу видови.",
+    "organization": "Различни видови живеат во групи, со живородени млади и родителска грижа.",
+    "importance": "Семено ширење, исхрана и други еколошки улоги зависно од видот.",
+    "sources": [
+      {
+        "title": "OpenStax – ’рбетници",
+        "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      },
+      {
+        "title": "Биологија на однесување",
+        "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+      }
+    ],
+    "notice": "Верскиот расказ не е експериментален доказ за еволутивна преобразба, ниту основа да се навредуваат луѓе или верски групи.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/12609944/large.jpeg",
+      "file": "https://www.inaturalist.org/photos/12609944",
+      "license": "CC0",
+      "author": "no rights reserved",
+      "taxon": "Macaca sylvanus"
+    }
+  },
+  {
+    "id": "pig",
+    "name": "Свиња",
+    "group": "Цицачи",
+    "scientific": "Sus scrofa – домашна или дива форма",
+    "verses": [
+      {
+        "ref": "2:173",
+        "context": "Свинското месо е наведено во контекст на забранета храна."
+      },
+      {
+        "ref": "5:3",
+        "context": "Се повторуваат забраните за определена храна."
+      },
+      {
+        "ref": "6:145",
+        "context": "Се спомнува свинско месо во контекст на верски пропис."
+      }
+    ],
+    "features": "Сештојаден цицач со развиено сетило за мирис. Дивата форма пребарува почва за растителна и животинска храна.",
+    "organization": "Живородени младенчиња; женките и младите често се движат во групи.",
+    "importance": "Дивите свињи влијаат на почвата и вегетацијата; домашните се одгледуваат во различни општества.",
+    "sources": [
+      {
+        "title": "OpenStax – ’рбетници",
+        "url": "https://openstax.org/books/biology-2e/pages/29-chapter-summary"
+      },
+      {
+        "title": "Биологија на однесување",
+        "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+      }
+    ],
+    "notice": "Верската забрана не значи дека животното нема биолошка улога; не се тврди дека секој контакт со свиња е медицинска опасност.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/34825790/large.jpg",
+      "file": "https://www.inaturalist.org/photos/34825790",
+      "license": "CC-BY",
+      "author": "(c) Cullen Hanks, some rights reserved (CC BY)",
+      "taxon": "Sus scrofa domesticus"
+    }
+  },
+  {
+    "id": "lion",
+    "name": "Лав / ловец",
+    "group": "Цицачи",
+    "scientific": "Panthera leo – традиционално толкување",
+    "verses": [
+      {
+        "ref": "74:50–51",
+        "context": "Исплашени диви магариња кои бегаат од касвара се споредба за одбивањето на поуката."
+      }
+    ],
+    "features": "Голем предатор со силно тело, канџи, сетила и заби приспособени за месојадна исхрана.",
+    "organization": "Лавовите често формираат групи со сродни женки и мажјаци; грижа за младите.",
+    "importance": "Влијаат врз популации на плен и други предатори; загрозени од губење живеалишта и конфликти.",
+    "sources": [
+      {
+        "title": "Panthera leo",
+        "url": "https://animaldiversity.org/accounts/Panthera_leo/"
+      },
+      {
+        "title": "Толкување на 74:50–51",
+        "url": "https://quran.com/74%3A50/tafsirs/en-tafsir-maarif-ul-quran"
+      }
+    ],
+    "notice": "Касвара може да означува лав, ловец или стрелец; не е сигурно единствено толкување.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/300761357/large.jpg",
+      "file": "https://www.inaturalist.org/photos/300761357",
+      "license": "CC-BY-SA",
+      "author": "(c) David Knox, some rights reserved (CC BY-SA)",
+      "taxon": "Panthera leo melanochaita"
+    }
+  },
+  {
+    "id": "clay",
+    "name": "Човекот, земјата и глината",
+    "group": "Човек и материја",
+    "scientific": "Homo sapiens; земјени материјали",
+    "verses": [
+      {
+        "ref": "23:12",
+        "context": "Создавањето на човекот се поврзува со екстракт од глина."
+      },
+      {
+        "ref": "15:26",
+        "context": "Се спомнува сува глина од изменета кал."
+      },
+      {
+        "ref": "32:7–9",
+        "context": "Почетокот на создавањето од глина се разликува од потомството."
+      },
+      {
+        "ref": "55:14",
+        "context": "Човечкото создавање се поврзува со сува глина слична на грнчарска материја."
+      },
+      {
+        "ref": "30:20",
+        "context": "Создавањето се поврзува со земја или прашина."
+      }
+    ],
+    "features": "Глината е збир на ситни минерални честички; често содржи слоевити алуминосиликати (на пример каолинит), вода и други минерали. Човечкото тело содржи главно кислород, јаглерод, водород и азот; калциум и фосфор се значајни во коските.",
+    "organization": "Човечката организираност: атоми → молекули → клетки → ткива → органи → органски системи. Елементите доаѓаат преку храна, вода и воздух и се вградуваат во биолошки молекули.",
+    "importance": "Геохемијата и биохемијата покажуваат дека живото тело и земјените материјали користат елементи од истата природна средина; нивните структури и пропорции се различни.",
+    "sources": [
+      {
+        "title": "USGS – минералогија на глина",
+        "url": "https://pubs.usgs.gov/info/clays/"
+      },
+      {
+        "title": "OpenStax – елементи во човечкото тело",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-1-elements-and-atoms-the-building-blocks-of-matter"
+      },
+      {
+        "title": "Организација на телото",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body"
+      }
+    ],
+    "notice": "Куранскиот текст е верско тврдење за создавањето. Споредбата на хемиски елементи не докажува лабораториски дека човекот е направен од конкретен минерал.",
+    "extra": [
+      "Каолинит – идеализирана формула: Al₂Si₂O₅(OH)₄. Реалните глини се смеси.",
+      "Кислородот е присутен и во минералите и во телото, но јаглеродот и азотот се суштински за органската материја."
+    ]
+  },
+  {
+    "id": "embryo",
+    "name": "Човечкиот развој",
+    "group": "Човек и материја",
+    "scientific": "Ембриологија",
+    "verses": [
+      {
+        "ref": "23:13–14",
+        "context": "Се наведуваат етапи на човечкиот развој во мајчината утроба."
+      },
+      {
+        "ref": "22:5",
+        "context": "Развојот на човекот е наведен во аргументација за воскресението."
+      },
+      {
+        "ref": "76:2",
+        "context": "Се спомнува мешана капка во рамки на создавањето и испитувањето."
+      }
+    ],
+    "features": "Оплодување, делба на клетките, вгнездување, формирање на слоеви и развој на органи. Современата ембриологија користи микроскопски и сликовни набљудувања.",
+    "organization": "Првите недели се формираат основите на главните органи. Ткивата од различни слоеви се развиваат преклопено и координирано.",
+    "importance": "Разбирање на развојот и на важноста на грижата за здравјето во бременоста.",
+    "sources": [
+      {
+        "title": "OpenStax – ембрионален развој",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development"
+      },
+      {
+        "title": "Развој на аксијален скелет",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-5-embryonic-development-of-the-axial-skeleton"
+      }
+    ],
+    "notice": "Куранските поими не се идентични со сите модерни ембриолошки термини. Не тврдиме дека коските во целост се развиваат пред мускулите.",
+    "extra": []
+  },
+  {
+    "id": "heart",
+    "name": "Срце",
+    "group": "Човек и материја",
+    "scientific": "Кардиоваскуларен систем",
+    "verses": [
+      {
+        "ref": "22:46",
+        "context": "Срцата се спомнуваат во контекст на разбирање и духовно согледување."
+      },
+      {
+        "ref": "13:28",
+        "context": "Во контекст на верата, срцата наоѓаат смиреност во спомнување на Аллах."
+      },
+      {
+        "ref": "16:78",
+        "context": "Се спомнуваат слух, вид и срца како благодати."
+      }
+    ],
+    "features": "Срцето е мускулен орган со четири комори; пумпа крв низ белодробна и системска циркулација.",
+    "organization": "Срцевиот мускул има свој електричен ритам; нервниот и хормонскиот систем го приспособуваат неговото работење.",
+    "importance": "Снабдување на ткивата со кислород и хранливи материи и отстранување отпадни продукти.",
+    "sources": [
+      {
+        "title": "OpenStax – системи на организмот",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body"
+      },
+      {
+        "title": "Развој на срцето",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-5-development-of-the-heart"
+      }
+    ],
+    "notice": "Духовната употреба на срцето во ајетите се разликува од физиолошката пумпна функција. Не тврди дека срцето е центар на мислење во медицинска смисла.",
+    "extra": []
+  },
+  {
+    "id": "eye",
+    "name": "Око и вид",
+    "group": "Човек и материја",
+    "scientific": "Очен и нервен систем",
+    "verses": [
+      {
+        "ref": "90:8",
+        "context": "Се спомнуваат двете очи како благодат."
+      },
+      {
+        "ref": "16:78",
+        "context": "Видот и слухот се наведуваат како дарови."
+      },
+      {
+        "ref": "17:36",
+        "context": "Човекот се повикува на одговорност за слухот, видот и срцето."
+      }
+    ],
+    "features": "Светлината минува низ рожница и леќа и се фокусира на мрежницата. Фоторецепторите ја претвораат светлината во нервни сигнали.",
+    "organization": "Очниот нерв пренесува информации до мозочните структури што го обработуваат видот.",
+    "importance": "Видот помага во ориентација, читање, учење и препознавање на околината.",
+    "sources": [
+      {
+        "title": "OpenStax – сетилни системи",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+      }
+    ],
+    "notice": "",
+    "extra": []
+  },
+  {
+    "id": "ear",
+    "name": "Уво и слух",
+    "group": "Човек и материја",
+    "scientific": "Аудитивен систем",
+    "verses": [
+      {
+        "ref": "16:78",
+        "context": "Слухот се наведува како еден од даровите на човекот."
+      },
+      {
+        "ref": "17:36",
+        "context": "Одговорност за користењето на слухот, видот и срцето."
+      }
+    ],
+    "features": "Надворешното уво собира звук, средното уво пренесува вибрации, а во внатрешното уво кохлеата ја преобразува механичката енергија во нервен сигнал.",
+    "organization": "Вестибуларниот систем во внатрешното уво е важен и за рамнотежа. Мозокот ги обработува сигналите.",
+    "importance": "Комуникација, ориентација и слушање. Слухот и видот се важни канали на знаење.",
+    "sources": [
+      {
+        "title": "OpenStax – сетилна перцепција",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+      }
+    ],
+    "notice": "",
+    "extra": []
+  },
+  {
+    "id": "skin",
+    "name": "Кожа и допир",
+    "group": "Човек и материја",
+    "scientific": "Интегументарен систем",
+    "verses": [
+      {
+        "ref": "4:56",
+        "context": "Кожата е спомната во верскиот опис на казна."
+      },
+      {
+        "ref": "41:20–21",
+        "context": "Се спомнуваат слухот, видот и кожата како сведоци."
+      }
+    ],
+    "features": "Кожата има епидермис и дермис со подлабок поткожен слој. Рецептори и нервни завршетоци реагираат на допир, температура и потенцијално оштетување.",
+    "organization": "Кожата ја одржува бариерата кон средината, придонесува за температура и спречува прекумерно губење вода.",
+    "importance": "Заштита, сетилна перцепција, терморегулација и синтеза на витамин D при соодветно изложување.",
+    "sources": [
+      {
+        "title": "OpenStax – функции на кожата",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system"
+      }
+    ],
+    "notice": "Куранот не е медицински протокол; биологијата не ја докажува природата на верската казна.",
+    "extra": []
+  },
+  {
+    "id": "bone",
+    "name": "Коски и мускули",
+    "group": "Човек и материја",
+    "scientific": "Скелетно-мускулен систем",
+    "verses": [
+      {
+        "ref": "75:3–4",
+        "context": "Се спомнува собирањето на коските и прстите во контекст на воскресението."
+      },
+      {
+        "ref": "36:78–79",
+        "context": "Прашањето за оживување на иструлени коски добива верски одговор."
+      },
+      {
+        "ref": "23:14",
+        "context": "Коските и месото се наведуваат во описот на развојот."
+      }
+    ],
+    "features": "Коските се живо ткиво со минерална компонента и колаген; мускулите се контрахираат и создаваат движење.",
+    "organization": "Скелетот е потпора, штити органи и складира минерали; коскената срцевина создава крвни клетки. Тетивите ги поврзуваат мускулите со коските.",
+    "importance": "Движење, заштита и одржување на минерална рамнотежа.",
+    "sources": [
+      {
+        "title": "OpenStax – функции на скелетот",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system"
+      },
+      {
+        "title": "Скелетни мускули",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+      }
+    ],
+    "notice": "",
+    "extra": []
+  },
+  {
+    "id": "hand",
+    "name": "Рака, прсти и врвови на прстите",
+    "group": "Човек и материја",
+    "scientific": "Рака и тактилен систем",
+    "verses": [
+      {
+        "ref": "75:4",
+        "context": "Се нагласува можноста Аллах да ги состави дури и врвовите на прстите при воскресението."
+      },
+      {
+        "ref": "36:65",
+        "context": "Рацете и нозете се спомнуваат како сведоци на делата."
+      }
+    ],
+    "features": "Човечката рака има коски, зглобови, мускули, тетиви, нерви и кожа. Папиларните линии на прстите создаваат шари.",
+    "organization": "Сетилната и моторната контрола овозможуваат прецизни движења и допир.",
+    "importance": "Пишување, работа, учење, комуникација и грижа за други.",
+    "sources": [
+      {
+        "title": "OpenStax – сетилни системи",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+      },
+      {
+        "title": "Скелетен систем",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system"
+      }
+    ],
+    "notice": "75:4 не е тврдење дека првпат е откриена идентификација со отпечатоци; поуката е за воскресението.",
+    "extra": []
+  },
+  {
+    "id": "tongue",
+    "name": "Јазик и усни",
+    "group": "Човек и материја",
+    "scientific": "Говор и вкус",
+    "verses": [
+      {
+        "ref": "90:9",
+        "context": "Јазикот и двете усни се спомнуваат како дарови."
+      },
+      {
+        "ref": "24:24",
+        "context": "Јазиците, рацете и нозете сведочат за делата."
+      }
+    ],
+    "features": "Јазикот е мускулен орган со сетилни рецептори за вкус, а усните придонесуваат за артикулација и внесување храна.",
+    "organization": "Говорот бара координација на дишењето, гласните жици, јазикот, усните, слухот и мозочните мрежи.",
+    "importance": "Комуникација, учење, вкус, џвакање и голтање.",
+    "sources": [
+      {
+        "title": "OpenStax – сетилна перцепција",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+      },
+      {
+        "title": "Анатомија и физиологија",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body"
+      }
+    ],
+    "notice": "",
+    "extra": []
+  },
+  {
+    "id": "blood",
+    "name": "Крв и циркулација",
+    "group": "Човек и материја",
+    "scientific": "Кардиоваскуларен систем",
+    "verses": [
+      {
+        "ref": "2:173",
+        "context": "Крвта е наведена во контекст на верски ограничувања за храна."
+      },
+      {
+        "ref": "6:145",
+        "context": "Се спомнува истечена крв."
+      },
+      {
+        "ref": "50:16",
+        "context": "Во поуката за Аллаховото знаење се користи израз за жила во вратот."
+      }
+    ],
+    "features": "Крвта содржи плазма, црвени и бели крвни клетки и тромбоцити. Црвените клетки пренесуваат кислород со хемоглобин.",
+    "organization": "Циркулацијата ги поврзува срцето, артериите, вените и капиларите.",
+    "importance": "Пренос на супстанции, коагулација, имунолошка функција и одржување стабилни внатрешни услови.",
+    "sources": [
+      {
+        "title": "OpenStax – системи на телото",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body"
+      },
+      {
+        "title": "Коски и создавање крвни клетки",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system"
+      }
+    ],
+    "notice": "Ајетите не се медицински совет или анатомски учебник.",
+    "extra": []
+  },
+  {
+    "id": "water",
+    "name": "Водата и животот",
+    "group": "Човек и материја",
+    "scientific": "H₂O и биолошки системи",
+    "verses": [
+      {
+        "ref": "21:30",
+        "context": "Се поврзува водата со живите битија."
+      },
+      {
+        "ref": "24:45",
+        "context": "Се спомнува создавањето на животните од вода, со различни начини на движење."
+      },
+      {
+        "ref": "25:54",
+        "context": "Се спомнува човечкото создавање од вода."
+      }
+    ],
+    "features": "Водата е поларна молекула и средина за многу биохемиски реакции. Таа е крупен дел од живите клетки.",
+    "organization": "Клетките го регулираат внесот и излезот на вода преку мембрани, а целиот организам ја одржува водната рамнотежа.",
+    "importance": "Транспорт на материи, температурна регулација и метаболизам.",
+    "sources": [
+      {
+        "title": "OpenStax – химиски состав",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-1-elements-and-atoms-the-building-blocks-of-matter"
+      },
+      {
+        "title": "Основи на биологија",
+        "url": "https://openstax.org/books/biology-2e/pages/33-chapter-summary"
+      }
+    ],
+    "notice": "Научната улога на водата не е доказ за конкретен метафизички механизам на создавањето.",
+    "extra": []
+  },
+  {
+    "id": "plants",
+    "name": "Растенијата и животот",
+    "group": "Растенија",
+    "scientific": "Пример Olea europaea",
+    "verses": [
+      {
+        "ref": "95:1",
+        "context": "Смоквата и маслинката се спомнуваат на почетокот на сурата."
+      },
+      {
+        "ref": "16:11",
+        "context": "Се наведуваат житни растенија, маслинки, палми, грозје и плодови."
+      },
+      {
+        "ref": "6:99",
+        "context": "Се опишува растењето на различни плодови и растенија по дожд."
+      },
+      {
+        "ref": "6:141",
+        "context": "Се спомнуваат градини, палми, посеви, маслинки и калинки."
+      }
+    ],
+    "features": "Растителните клетки со хлоропласти ја користат светлината за синтеза на органски соединенија. Корени, стебла и листови имаат различни функции.",
+    "organization": "Растенијата се развиваат од семиња или вегетативно; цветањето, опрашувањето и создавањето плодови се разновидни.",
+    "importance": "Произведуваат органска материја, се основа на многу синџири на исхрана и даваат храна и живеалишта.",
+    "sources": [
+      {
+        "title": "OpenStax – основи на животот",
+        "url": "https://openstax.org/books/biology/pages/1-2-themes-and-concepts-of-biology"
+      }
+    ],
+    "notice": "Ова е почетна заедничка картичка; поединечните растенија ќе се обработуваат со посебни страници.",
+    "extra": [],
+    "photo": {
+      "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/687346501/large.jpg",
+      "file": "https://www.inaturalist.org/photos/687346501",
+      "license": "CC-BY",
+      "author": "(c) zebedeugalinha, some rights reserved (CC BY)",
+      "taxon": "Olea europaea europaea"
+    }
+  },
+  {
+    "id": "wild",
+    "name": "Животински заедници и диви животни",
+    "group": "Други ’рбетници",
+    "scientific": "Животни – општи поими",
+    "verses": [
+      {
+        "ref": "6:38",
+        "context": "Земните животни и птиците се наречени заедници."
+      },
+      {
+        "ref": "81:5",
+        "context": "Дивите животни се спомнуваат во описот на Судниот ден."
+      },
+      {
+        "ref": "5:3",
+        "context": "Се спомнува животно нападнато од диво ѕверче."
+      },
+      {
+        "ref": "5:4",
+        "context": "Се спомнуваат животни обучени за лов."
+      }
+    ],
+    "features": "Екологијата ги разгледува организмите како популации, заедници и екосистеми. Секоја група има различни адаптации.",
+    "organization": "Организмите се поврзани преку конкуренција, предаторство, симбиоза и други интеракции.",
+    "importance": "Зачувувањето на разновидноста и живеалиштата е важно за функционирањето на екосистемите.",
+    "sources": [
+      {
+        "title": "OpenStax – екологија и однесување",
+        "url": "https://openstax.org/books/biology-2e/pages/45-chapter-summary"
+      }
+    ],
+    "notice": "Овие се општи поими а не конкретни видови. Не се додаваат животни кои не се сигурно именувани само според претпоставка.",
+    "extra": []
+  },
+  {
+    "id": "nose",
+    "name": "Нос, заби и сетило за мирис",
+    "group": "Човек и материја",
+    "scientific": "Дишен и сетилен систем",
+    "verses": [
+      {
+        "ref": "5:45",
+        "context": "Се спомнуваат око, нос, уво и заб во правен контекст."
+      },
+      {
+        "ref": "96:15–16",
+        "context": "Челото и перчемот се спомнуваат во поука за лажење и грев."
+      }
+    ],
+    "features": "Воздухот минува низ носната празнина; мирисните рецептори реагираат на молекули. Забите учествуваат во механичко дробење на храната. Мозокот обработува сложени сетилни и когнитивни информации.",
+    "organization": "Сетилата, усната и носната празнина и нервниот систем работат координирано.",
+    "importance": "Мирисот помага во препознавање храна и околина, а забите во исхрана и говор.",
+    "sources": [
+      {
+        "title": "OpenStax – сетилни системи",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+      },
+      {
+        "title": "Организација на телото",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body"
+      }
+    ],
+    "notice": "96:15–16 не именува одреден мозочен центар за лажење. 5:45 е правен контекст, не медицински совет.",
+    "extra": []
+  }
+]
